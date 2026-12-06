@@ -226,7 +226,7 @@ MonoBehaviour:
   projectileLifetime: 0.79
   poolSize: 8
   audioSource: {fileID: 9128761042896281153}
-  chargeLoopClip: {fileID: 8300000, guid: ff443b40e3dfd4e06b2579bc06603e5f, type: 3}
+  chargeLoopClip: {fileID: 8300000, guid: 25b90b2dc2bf94176b312645b5d542a3, type: 3}
   chargeLoop:
     volume: 1
     volumeAtStart: 0.4
@@ -594,7 +594,7 @@ MonoBehaviour:
   m_Intensity: 2.4
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 51d7fb60
+  m_ApplyToSortingLayers: 51d7fb60i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -609,6 +609,9 @@ MonoBehaviour:
   m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
   m_LocalBounds:
     m_Center: {x: 0, y: -0.00000011920929, z: 0}
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
