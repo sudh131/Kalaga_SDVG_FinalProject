@@ -47,6 +47,8 @@ GameObject:
   - component: {fileID: 9128761042896281153}
   - component: {fileID: 3470382799008811181}
   - component: {fileID: 581605950140953784}
+  - component: {fileID: 827565686265762259}
+  - component: {fileID: -7557896642077115252}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -410,6 +412,43 @@ MonoBehaviour:
   landClip: {fileID: 8300000, guid: 21e1cc6dfaf884659832afc978d08640, type: 3}
   landVolume: 1
   pitchVariation: 0.08
+--- !u!114 &827565686265762259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2836341775375296590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcc1c7d0888054fb88064a343ecbd837, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 1
+  isStaticObject: 0
+  usePositionOffsetData: 0
+  m_positionOffsetData:
+    KeepMe: 1
+    positionOffset: {x: 0, y: 0, z: 0}
+  scalingFactor: 1
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1
+--- !u!114 &-7557896642077115252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2836341775375296590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059944c3e71834270ab61dd6eb442851, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkRoomAwareObject
+  m_Collider: {fileID: 0}
 --- !u!1 &2970305923993789342
 GameObject:
   m_ObjectHideFlags: 0

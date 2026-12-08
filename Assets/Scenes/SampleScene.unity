@@ -15981,6 +15981,7 @@ GameObject:
   - component: {fileID: 951891463}
   - component: {fileID: 951891469}
   - component: {fileID: 951891468}
+  - component: {fileID: 951891470}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -16170,6 +16171,14 @@ MonoBehaviour:
   scalingFactor: 1
   m_posOffsetData: {fileID: 0}
   listenerMask: 1
+--- !u!81 &951891470
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 951891462}
+  m_Enabled: 1
 --- !u!1 &996153128
 GameObject:
   m_ObjectHideFlags: 0
@@ -22520,7 +22529,7 @@ MonoBehaviour:
   musicGroup: {fileID: -1388303526965537018, guid: 93ecc3ce3e633438296f94114b1bd2eb, type: 2}
   ambienceGroup: {fileID: 5059764253823724997, guid: 93ecc3ce3e633438296f94114b1bd2eb, type: 2}
   levelMusic: {fileID: 8300000, guid: 07a00d8d3606b4478b17d21b99a14f41, type: 3}
-  levelMusicVolume: 1
+  levelMusicVolume: 0
   ambience: {fileID: 8300000, guid: 025c3983dae584f788fefc085337c1fb, type: 3}
   ambienceVolume: 0.5
   fadeDuration: 1.5

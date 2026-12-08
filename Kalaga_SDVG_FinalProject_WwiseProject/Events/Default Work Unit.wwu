@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Player" ID="{BFFE6098-8A46-4E32-BDB9-033835805BA4}" ShortID="962826679">
+					<ChildrenList>
+						<Event Name="PlayerChargeLoop_Start" ID="{8ABE46DF-5ACF-41C2-A14B-7AF205269EA7}"/>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>
