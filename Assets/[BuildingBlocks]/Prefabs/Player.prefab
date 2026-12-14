@@ -229,6 +229,14 @@ MonoBehaviour:
   poolSize: 8
   audioSource: {fileID: 9128761042896281153}
   chargeLoopClip: {fileID: 8300000, guid: 25b90b2dc2bf94176b312645b5d542a3, type: 3}
+  SFX_Player_ChargeLoop_Start:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 4b2dd1daadc36497aa0d6b701fe28ee1, type: 2}
+  SFX_Player_ChargeLoop_Stop:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 6f1d812e056074e34a1b39ff85b96296, type: 2}
   chargeLoop:
     volume: 1
     volumeAtStart: 0.4
@@ -236,10 +244,22 @@ MonoBehaviour:
     fadeOutTime: 0.1
     pitchAtFullCharge: 1.4
   meleeReleaseClip: {fileID: 8300000, guid: 25b90b2dc2bf94176b312645b5d542a3, type: 3}
+  SFX_Player_AttackSlash:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 4795f55aa918b4820be359b20a8053c0, type: 2}
   meleeReleaseVolume: 0.7
   projectileReleaseClip: {fileID: 8300000, guid: a0ce4d4fa61ab4bf7878f01bf66df613, type: 3}
+  SFX_Player_ProjectileAttack:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: b41dbc6bb98c44b2a8de7196497cccff, type: 2}
   projectileReleaseVolume: 0.7
   projectileHitClip: {fileID: 8300000, guid: 4d3ff68203c4a441aa8c64e3d115262d, type: 3}
+  SFX_Player_ProjectileHit:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: de6624d3fae5941e0ab406ec60f24340, type: 2}
   projectileHitVolume: 0.7
   pitchVariation: 0.08
 --- !u!82 &9128761042896281153
@@ -405,11 +425,23 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 907f4ab2634e848238f3a661b345cb0d, type: 3}
   - {fileID: 8300000, guid: 8e80ccea3b1d643e2834f689756208d1, type: 3}
   - {fileID: 8300000, guid: 35e8c845f562541b9bc726d2a1f722f2, type: 3}
+  SFX_Player_Footstep:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 1466a6bf4b946416aa87eb36a1eda049, type: 2}
   footstepStride: 1.75
   footstepVolume: 1
   jumpClip: {fileID: 8300000, guid: 4f97c4a071113471580ead42599419c1, type: 3}
+  SFX_Player_Jump:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 8bfb52255892544a4a94c325a5ffb4ae, type: 2}
   jumpVolume: 1
   landClip: {fileID: 8300000, guid: 21e1cc6dfaf884659832afc978d08640, type: 3}
+  SFX_Player_Land:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e51b0a8404bc94cba87bf6b761d218de, type: 2}
   landVolume: 1
   pitchVariation: 0.08
 --- !u!114 &827565686265762259

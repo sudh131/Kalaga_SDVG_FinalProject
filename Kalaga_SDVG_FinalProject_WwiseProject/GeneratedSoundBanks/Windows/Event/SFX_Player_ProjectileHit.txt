@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3358885831	SFX_Player_ProjectileHit			\Default Work Unit\Player\Combat\SFX_Player_ProjectileHit	
+

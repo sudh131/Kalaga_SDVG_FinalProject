@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1797387588",
+    "Type": "Event",
+    "GUID": "{E8C36135-A4E6-450A-9F72-99610F7E5D1E}",
+    "Language": "SFX",
+    "Hash": "{E634C5AC-C0E9-FAD7-BF1D-2EAD74082556}",
+    "ObjectPath": "SFX_Player_AttackSlash",
+    "ShortName": "SFX_Player_AttackSlash",
+    "Path": "Event/SFX_Player_AttackSlash.bnk",
+    "Media": [
+     {
+      "Id": "228905598",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_AttackSlash\\SFX_Player_AttackSlash_3.wav",
+      "Path": "Media/228905598.wem",
+      "CachePath": "8C/{8CB8A111-FC30-19F8-0616-21519DA58122}.wem"
+     },
+     {
+      "Id": "916728459",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_AttackSlash\\SFX_Player_AttackSlash_2.wav",
+      "Path": "Media/916728459.wem",
+      "CachePath": "02/{02B56450-B6F9-2059-7126-EF6DB34F3439}.wem"
+     },
+     {
+      "Id": "1045616329",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_AttackSlash\\SFX_Player_AttackSlash_1.wav",
+      "Path": "Media/1045616329.wem",
+      "CachePath": "8A/{8ACD3F9A-5372-823B-EF1D-81685869164E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1797387588",
+      "Name": "SFX_Player_AttackSlash",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Combat\\SFX_Player_AttackSlash",
+      "GUID": "{E8C36135-A4E6-450A-9F72-99610F7E5D1E}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "228905598"
+       },
+       {
+        "Id": "916728459"
+       },
+       {
+        "Id": "1045616329"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{B45BE94C-15C1-DB91-9DD0-8B79C9682749}"
+ }
+}

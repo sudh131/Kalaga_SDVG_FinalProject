@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3731003780",
+    "Type": "Event",
+    "GUID": "{F1654952-4EDC-4A74-8B5F-4F570A225030}",
+    "Language": "SFX",
+    "Hash": "{E3A9F577-A88C-2A6B-AE8B-98621A59E76F}",
+    "ObjectPath": "SFX_Player_ProjectileAttack",
+    "ShortName": "SFX_Player_ProjectileAttack",
+    "Path": "Event/SFX_Player_ProjectileAttack.bnk",
+    "Media": [
+     {
+      "Id": "465161348",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Projectile\\SFX _Player_ProjectileAttack.wav",
+      "Path": "Media/465161348.wem",
+      "CachePath": "61/{61112D8F-8D76-F78D-03BD-46BB705C88F2}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3731003780",
+      "Name": "SFX_Player_ProjectileAttack",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Combat\\SFX_Player_ProjectileAttack",
+      "GUID": "{F1654952-4EDC-4A74-8B5F-4F570A225030}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "1.68421",
+      "DurationMax": "1.68421",
+      "MediaRefs": [
+       {
+        "Id": "465161348"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{1DB5DA32-4A7F-C1D4-B131-8DF06F7A2EC0}"
+ }
+}

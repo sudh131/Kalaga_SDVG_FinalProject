@@ -83,16 +83,39 @@ namespace Blocks.Attack
         [Tooltip("Plays the release sounds. Leave empty to use the AudioSource on this GameObject.")]
         [SerializeField] AudioSource audioSource;
         [Tooltip("Looping sound held while charging, melee or projectile. It fades in, so it can be matched to the wind-up animation.")]
+        
+        //------------------------------------------------------Charge Loop SFX-----------------------------------------------------------
         [SerializeField] AudioClip chargeLoopClip;
+        public AK.Wwise.Event SFX_Player_ChargeLoop_Start;
+
+        public AK.Wwise.Event SFX_Player_ChargeLoop_Stop;
+
         [SerializeField] ChargeLoopSettings chargeLoop = ChargeLoopSettings.Default;
         [Tooltip("Played once the moment the melee attack is released.")]
+        
+        //------------------------------------------------------Melee Release SFX-----------------------------------------------------------
+        
         [SerializeField] AudioClip meleeReleaseClip;
+
+        public AK.Wwise.Event SFX_Player_AttackSlash;
+        
         [SerializeField][Range(0f, 5f)] float meleeReleaseVolume = 2.5f;
         [Tooltip("Played once the moment the projectile is released.")]
+        
+        //------------------------------------------------------Projectile Release SFX-----------------------------------------------------------
         [SerializeField] AudioClip projectileReleaseClip;
+
+        public AK.Wwise.Event SFX_Player_ProjectileAttack;
+
         [SerializeField][Range(0f, 5f)] float projectileReleaseVolume = 2.5f;
         [Tooltip("Played when the projectile hits something it can damage — the counterpart to Projectile Hit Vfx Prefab.")]
+
+        
+        //------------------------------------------------------Projectile Hit SFX-----------------------------------------------------------
         [SerializeField] AudioClip projectileHitClip;
+
+        public AK.Wwise.Event SFX_Player_ProjectileHit;
+
         [SerializeField][Range(0f, 5f)] float projectileHitVolume = 2.5f;
         [Tooltip("Each release sound is pitched up or down by up to this much, so repeats don't sound identical. 0 = no variation.")]
         [SerializeField][Range(0f, 0.5f)] float pitchVariation = 0.08f;
@@ -186,6 +209,8 @@ namespace Blocks.Attack
             // Take the generated child with it, so re-initializing this ability doesn't stack up copies.
             m_Audio?.DestroyLoop();
 
+            SFX_Player_ChargeLoop_Stop.Post(gameObject);
+
             m_MeleeHandle = null;
             m_ProjectileHandle = null;
             m_PlayProjectileHitSfx = null;
@@ -241,6 +266,8 @@ namespace Blocks.Attack
             Character.NotifyAttackCharging(true);
             m_Audio.StartLoop(chargeLoopClip, in chargeLoop);
 
+            SFX_Player_ChargeLoop_Start.Post(gameObject);
+
             // A buffered press can flush after the button was already released; resolve it as a quick tap.
             if (!m_MeleeHandle.IsPressed) ReleaseCharge();
         }
@@ -256,7 +283,12 @@ namespace Blocks.Attack
             Character.NotifyAttackPerformed();
 
             m_Audio.StopLoop(immediate: false);
+
+            SFX_Player_ChargeLoop_Stop.Post(gameObject);
+
             m_Audio.Play(meleeReleaseClip, meleeReleaseVolume);
+
+            SFX_Player_AttackSlash.Post(gameObject);
 
             // A zero windup lands on the same frame the button comes up.
             if (!BeginWindup(meleeWindupTime))
@@ -278,6 +310,8 @@ namespace Blocks.Attack
             Character.NotifyAttackCharging(true);
             m_Audio.StartLoop(chargeLoopClip, in chargeLoop);
 
+            SFX_Player_ChargeLoop_Start.Post(gameObject);
+
             // A buffered press can flush after the button was already released; resolve it as a quick tap.
             if (!m_ProjectileHandle.IsPressed) ReleaseProjectileCharge();
         }
@@ -293,7 +327,12 @@ namespace Blocks.Attack
             Character.NotifyAttackPerformed();
 
             m_Audio.StopLoop(immediate: false);
+
+            SFX_Player_ChargeLoop_Stop.Post(gameObject);
+
             m_Audio.Play(projectileReleaseClip, projectileReleaseVolume);
+
+            SFX_Player_ProjectileAttack.Post(gameObject);
 
             // A zero windup releases on the same frame the button comes up.
             if (!BeginWindup(projectileWindupTime))
@@ -391,6 +430,8 @@ namespace Blocks.Attack
                 m_ChargingKind = AttackKind.None;
                 Character?.NotifyAttackCharging(false);
 
+                SFX_Player_ChargeLoop_Stop.Post(gameObject);
+
                 // Cut dead, not faded: a hit freezes attack ticks, and a fade nothing ticks down sticks.
                 m_Audio.StopLoop(immediate: true);
             }
@@ -406,6 +447,8 @@ namespace Blocks.Attack
         void PlayProjectileHitSfx()
         {
             m_Audio.Play(projectileHitClip, projectileHitVolume);
+
+            SFX_Player_ProjectileHit.Post(gameObject);
         }
 
         bool HasOneShotClips => meleeReleaseClip != null || projectileReleaseClip != null

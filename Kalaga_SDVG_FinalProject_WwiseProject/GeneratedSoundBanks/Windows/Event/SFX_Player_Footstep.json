@@ -1,0 +1,85 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1496847411",
+    "Type": "Event",
+    "GUID": "{9A74145C-17CE-4F82-B805-D4CF061F8547}",
+    "Language": "SFX",
+    "Hash": "{0E68FA71-B0CB-97C9-0213-2CB71AA196BD}",
+    "ObjectPath": "SFX_Player_Footstep",
+    "ShortName": "SFX_Player_Footstep",
+    "Path": "Event/SFX_Player_Footstep.bnk",
+    "Media": [
+     {
+      "Id": "107526968",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Movement\\SFX_Player_Footsteps\\SFX_Player_Footstep_3.wav",
+      "Path": "Media/107526968.wem",
+      "CachePath": "1E/{1E818ECE-3620-C9CC-4815-32F83BA8717C}.wem"
+     },
+     {
+      "Id": "173866987",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Movement\\SFX_Player_Footsteps\\SFX_Player_Footstep_4.wav",
+      "Path": "Media/173866987.wem",
+      "CachePath": "3A/{3A9DBB54-E597-4A7D-F67B-37A2816FF21F}.wem"
+     },
+     {
+      "Id": "573800965",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Movement\\SFX_Player_Footsteps\\SFX_Player_Footstep_2.wav",
+      "Path": "Media/573800965.wem",
+      "CachePath": "C1/{C18F2FF6-6637-F61F-2639-6056A8CAEB45}.wem"
+     },
+     {
+      "Id": "1043532746",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Movement\\SFX_Player_Footsteps\\SFX_Player_Footstep_1.wav",
+      "Path": "Media/1043532746.wem",
+      "CachePath": "AD/{ADC68F72-12FD-900B-3A61-619C243E879A}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1496847411",
+      "Name": "SFX_Player_Footstep",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Movement\\SFX_Player_Footstep",
+      "GUID": "{9A74145C-17CE-4F82-B805-D4CF061F8547}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.25",
+      "DurationMax": "0.25",
+      "MediaRefs": [
+       {
+        "Id": "107526968"
+       },
+       {
+        "Id": "173866987"
+       },
+       {
+        "Id": "573800965"
+       },
+       {
+        "Id": "1043532746"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{404FBAD7-5E42-AD6D-8C4E-18DD057EE153}"
+ }
+}

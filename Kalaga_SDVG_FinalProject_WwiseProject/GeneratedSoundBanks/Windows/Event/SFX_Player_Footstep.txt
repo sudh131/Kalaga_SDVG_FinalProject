@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1496847411	SFX_Player_Footstep			\Default Work Unit\Player\Movement\SFX_Player_Footstep	
+

@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2972376730",
+    "Type": "Event",
+    "GUID": "{31B0C23C-59E7-4425-AF45-2D74BD9E1C70}",
+    "Language": "SFX",
+    "Hash": "{F4B41E11-06E5-49C1-3864-AF0F1462EEF8}",
+    "ObjectPath": "SFX_Player_Land",
+    "ShortName": "SFX_Player_Land",
+    "Path": "Event/SFX_Player_Land.bnk",
+    "Media": [
+     {
+      "Id": "479755811",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Movement\\SFX_Player_Land.wav",
+      "Path": "Media/479755811.wem",
+      "CachePath": "23/{23C7C441-5316-A160-732B-83D17EE42ACD}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2972376730",
+      "Name": "SFX_Player_Land",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Movement\\SFX_Player_Land",
+      "GUID": "{31B0C23C-59E7-4425-AF45-2D74BD9E1C70}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.2578125",
+      "DurationMax": "0.2578125",
+      "MediaRefs": [
+       {
+        "Id": "479755811"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{D049EEAA-11C4-635D-042C-5C45845DD1B9}"
+ }
+}

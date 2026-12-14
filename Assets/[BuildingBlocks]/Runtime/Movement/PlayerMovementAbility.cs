@@ -67,16 +67,29 @@ namespace Blocks.Movement
         [Tooltip("Plays the movement sounds. Leave empty to use the AudioSource on this GameObject.")]
         [SerializeField] AudioSource audioSource;
         [Tooltip("Footstep sounds — one is picked at random per step, so a handful keeps walking from sounding looped.")]
+
+        //---------------------------------------------------FOOTSTEPS SFX----------------------------------------------------------------
         [SerializeField] AudioClip[] footstepClips;
+
+        public AK.Wwise.Event SFX_Player_Footstep;
+
         [Tooltip("Ground covered between footsteps, in units. Measuring in distance rather than time keeps the steps in sync with the legs whether walking or sprinting.")]
         [SerializeField] float footstepStride = 1.75f;
         [Tooltip("1 is the clip's own level; above that boosts it. Footstep recordings are usually mastered far quieter than music, so they need the boost to be heard at all.")]
         [SerializeField][Range(0f, 5f)] float footstepVolume = 3f;
         [Tooltip("Played once when a jump starts.")]
+
+        //---------------------------------------------------JUMP & LAND SFX----------------------------------------------------------------
         [SerializeField] AudioClip jumpClip;
+
+        public AK.Wwise.Event SFX_Player_Jump;
+
         [SerializeField][Range(0f, 5f)] float jumpVolume = 2.5f;
         [Tooltip("Played once on touchdown.")]
         [SerializeField] AudioClip landClip;
+
+        public AK.Wwise.Event SFX_Player_Land;
+
         [SerializeField][Range(0f, 5f)] float landVolume = 2.5f;
         [Tooltip("Each sound is pitched up or down by up to this much, so repeats don't sound identical. 0 = no variation.")]
         [SerializeField][Range(0f, 0.5f)] float pitchVariation = 0.08f;
@@ -214,6 +227,8 @@ namespace Blocks.Movement
             SpawnVfx(jumpVfxPrefab, FeetPosition);
             m_Audio.Play(jumpClip, jumpVolume);
 
+            SFX_Player_Jump.Post(gameObject);
+
             m_CanCutJump = true;
         }
 
@@ -247,6 +262,8 @@ namespace Blocks.Movement
         {
             SpawnVfx(landVfxPrefab, FeetPosition);
             m_Audio.Play(landClip, landVolume);
+
+            SFX_Player_Land.Post(gameObject);
         }
 
         void TickFootsteps(float deltaTime)
@@ -270,6 +287,8 @@ namespace Blocks.Movement
         void PlayFootstep()
         {
             m_Audio.PlayRandom(footstepClips, footstepVolume);
+
+            SFX_Player_Footstep.Post(gameObject);
         }
 
         void SetUpAudio()

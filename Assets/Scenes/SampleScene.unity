@@ -859,6 +859,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1687641758679843737, guid: f0dde04f89ab0406298c602110e628e7, type: 3}
+      propertyPath: SFX_Player_ChargeLoop_Stop.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 6f1d812e056074e34a1b39ff85b96296, type: 2}
+    - target: {fileID: 1687641758679843737, guid: f0dde04f89ab0406298c602110e628e7, type: 3}
+      propertyPath: SFX_Player_ChargeLoop_Start.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 4b2dd1daadc36497aa0d6b701fe28ee1, type: 2}
     - target: {fileID: 2836341775375296590, guid: f0dde04f89ab0406298c602110e628e7, type: 3}
       propertyPath: m_Name
       value: Player

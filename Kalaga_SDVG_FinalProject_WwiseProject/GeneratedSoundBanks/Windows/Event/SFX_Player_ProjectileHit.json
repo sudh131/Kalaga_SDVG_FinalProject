@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3358885831",
+    "Type": "Event",
+    "GUID": "{8B90436E-55BD-426D-A982-12F0BB25E752}",
+    "Language": "SFX",
+    "Hash": "{C429D681-A3D8-4E66-0B1E-E709F7B5EAEF}",
+    "ObjectPath": "SFX_Player_ProjectileHit",
+    "ShortName": "SFX_Player_ProjectileHit",
+    "Path": "Event/SFX_Player_ProjectileHit.bnk",
+    "Media": [
+     {
+      "Id": "20057195",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Projectile\\SFX_Player_ProjectileHit.wav",
+      "Path": "Media/20057195.wem",
+      "CachePath": "3A/{3A85F8D6-8F1F-215F-35F2-0C0AD6F661FB}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3358885831",
+      "Name": "SFX_Player_ProjectileHit",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Combat\\SFX_Player_ProjectileHit",
+      "GUID": "{8B90436E-55BD-426D-A982-12F0BB25E752}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.609375",
+      "DurationMax": "0.609375",
+      "MediaRefs": [
+       {
+        "Id": "20057195"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{50B4EFB5-3FD7-8D40-B01C-463ED55D0B91}"
+ }
+}
