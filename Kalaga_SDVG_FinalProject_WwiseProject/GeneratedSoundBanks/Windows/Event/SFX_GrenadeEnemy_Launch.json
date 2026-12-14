@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{002727A2-2E0A-4EC8-A6AA-5A0ECD268362}",
     "Language": "SFX",
-    "Hash": "{0AE7C25B-A5F2-A903-6337-BDA386B10503}",
+    "Hash": "{AE878353-B6A7-8ED6-0931-1B0963C33010}",
     "ObjectPath": "SFX_GrenadeEnemy_Launch",
     "ShortName": "SFX_GrenadeEnemy_Launch",
     "Path": "Event/SFX_GrenadeEnemy_Launch.bnk",
@@ -44,6 +44,6 @@
     ]
    }
   ],
-  "FileHash": "{FD4588F8-6B93-24C8-FC2B-128CC193DA63}"
+  "FileHash": "{8D02F6B4-D171-68A9-80B4-12E377ADCCA1}"
  }
 }

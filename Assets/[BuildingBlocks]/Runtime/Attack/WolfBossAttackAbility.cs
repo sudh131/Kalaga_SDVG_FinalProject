@@ -426,8 +426,8 @@ namespace Blocks.Attack
 
                 // Cut dead, not faded: nothing would tick the fade down once the stun freezes attack ticks.
                 m_Audio.StopLoop(immediate: true);
-               SFX_Boss_ChargeLoop_Stop.Post(gameObject);
-               SFX_Boss_AttackSlash_Stop.Post(gameObject);
+               //SFX_Boss_ChargeLoop_Stop.Post(gameObject);
+               //SFX_Boss_AttackSlash_Stop.Post(gameObject);
             }
 
             // The swing sound leads the impact frame by the whole windup, so an interrupt always catches
@@ -474,7 +474,7 @@ namespace Blocks.Attack
             if (immediate || !isActiveAndEnabled)
             {
                 m_SwingSource.Stop();
-                SFX_Boss_AttackSlash_Stop.Post(gameObject);
+                //SFX_Boss_AttackSlash_Stop.Post(gameObject);
                 return;
             }
 

@@ -42,7 +42,12 @@ namespace Blocks.Extras
         [Tooltip("Trim for the fight music. Tracks are rarely mastered at the same level as the level music.")]
         [SerializeField, Range(0f, 1f)] float areaMusicVolume = 0.27f;
         [Tooltip("Played once when the door opens, over the top of the music.")]
+
+        //----------------------------------------------Victory Stinger-----------------------------------
         [SerializeField] AudioClip victoryStinger;
+
+        public AK.Wwise.Event SFX_GameEnd_Victory;
+
         [SerializeField, Range(0f, 1f)] float victoryStingerVolume = 0.4f;
         [Tooltip("How long the player must stay out of the trigger before the fight music switches back.")]
         [SerializeField, Min(0f)] float musicRetreatDelay = 3f;
@@ -172,6 +177,8 @@ namespace Blocks.Extras
             CancelMusicRetreat();
             m_IsAreaMusicPlaying = false;
             if (levelAudio != null) levelAudio.PlayStinger(victoryStinger, victoryStingerVolume);
+
+            SFX_GameEnd_Victory.Post(gameObject);
 
             character.NotifyVictory();
             if (victoryPauseDuration > 0f) m_VictoryPauseRoutine = StartCoroutine(VictoryPauseRoutine(character));

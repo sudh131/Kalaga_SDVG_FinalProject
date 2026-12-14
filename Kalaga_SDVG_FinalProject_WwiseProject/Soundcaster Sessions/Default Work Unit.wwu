@@ -39,6 +39,18 @@
 						</Module>
 					</ModuleList>
 				</SoundcasterSession>
+				<SoundcasterSession Name="Boss Testing" ID="{79F2BD76-09C5-4A48-A839-C395EFA322B5}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="SFX_Boss_AttackSlash" ID="{A75CE5CF-52D3-4880-8961-5E00AF6A8163}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Boss_AttackSlash_Stop" ID="{A2A8A5A9-568F-4D7A-A282-5C39545D23C3}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>

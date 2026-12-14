@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{F0633BAD-8ECE-44F8-B628-0790A0121241}",
     "Language": "SFX",
-    "Hash": "{CEA6A3B9-6D2D-B5E9-ADAC-DD1C9350BC28}",
+    "Hash": "{8873600D-DDE7-A86E-C693-4F38AAD13260}",
     "ObjectPath": "SFX_Ambience_Start",
     "ShortName": "SFX_Ambience_Start",
     "Path": "Event/SFX_Ambience_Start.bnk",
@@ -42,6 +42,6 @@
     ]
    }
   ],
-  "FileHash": "{AF48DA0D-FE07-C198-2159-09F7365AFAF8}"
+  "FileHash": "{B8D29AA9-377C-3EEC-7D32-B083C778360C}"
  }
 }

@@ -16333,6 +16333,10 @@ MonoBehaviour:
   areaMusic: {fileID: 8300000, guid: 89c4c5bcc7f084d2e933bda4da618734, type: 3}
   areaMusicVolume: 0.27
   victoryStinger: {fileID: 8300000, guid: 61a102c0c56cb401798a3d50f9f82a93, type: 3}
+  SFX_GameEnd_Victory:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 447c04f8b4cf64dcbb8b53756f3b1e73, type: 2}
   victoryStingerVolume: 0.4
   musicRetreatDelay: 3
 --- !u!61 &1005206086

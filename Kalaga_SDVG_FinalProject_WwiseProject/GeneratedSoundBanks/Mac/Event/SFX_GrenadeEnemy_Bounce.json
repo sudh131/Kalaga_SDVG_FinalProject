@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{314420D9-3A4F-48F2-ACF5-1866EA58779F}",
     "Language": "SFX",
-    "Hash": "{F6EAE781-1987-AB99-4DD5-6ADFDA9939B4}",
+    "Hash": "{CABEC5FB-E41B-0B6D-8A2A-A9FA3C6100EE}",
     "ObjectPath": "SFX_GrenadeEnemy_Bounce",
     "ShortName": "SFX_GrenadeEnemy_Bounce",
     "Path": "Event/SFX_GrenadeEnemy_Bounce.bnk",
@@ -44,6 +44,6 @@
     ]
    }
   ],
-  "FileHash": "{D545D1D3-BE6D-FF63-ED9F-0F656A8645F5}"
+  "FileHash": "{57EC7935-5D6A-9DC7-515C-759F085BA602}"
  }
 }

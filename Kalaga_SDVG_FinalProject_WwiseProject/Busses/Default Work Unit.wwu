@@ -9,6 +9,13 @@
 							<ObjectRef Name="System" ID="{171A7BE2-6B45-4208-B91F-79CD58C06548}" WorkUnitID="{C70F2808-73C8-4419-B1DD-C49E183588A2}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<EffectSlot Name="" ID="{65E5613D-3A9C-4179-BFB8-DE5EE30A71DB}" ShortID="504312371">
+								<ReferenceList/>
+							</EffectSlot>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

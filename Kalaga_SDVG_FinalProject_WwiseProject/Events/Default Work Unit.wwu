@@ -104,6 +104,240 @@
 								</Event>
 							</ChildrenList>
 						</Folder>
+						<Event Name="SFX_Player_Respawn" ID="{9B58E9AE-2CAD-470F-84C9-83AF69D12508}">
+							<ChildrenList>
+								<Action Name="" ID="{BCE1B3A6-EEB9-4CA1-927B-E3C2EFF7DFDC}" ShortID="862301213">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Player_Respawn" ID="{FFEB0D9F-E83D-488B-A474-FA318A637C9F}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Melee Enemy" ID="{E9359B9C-56D1-4C69-85A0-E0008ED488A4}" ShortID="565629457">
+					<ChildrenList>
+						<Event Name="SFX_MeleeEnemy_Growl" ID="{171F3A9D-49AC-4B74-8925-641B943FA67B}">
+							<ChildrenList>
+								<Action Name="" ID="{EDB79B7B-3FBE-4AE6-B55C-B1CC53635366}" ShortID="376117655">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_MeleeEnemy_Growl" ID="{C8BA7ECE-2D6F-4D8F-9D63-150EFC9AA9F6}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_MeleeEnemy_AttackSlash" ID="{6CC2C9A3-1D93-490B-9E65-2B527F502799}">
+							<ChildrenList>
+								<Action Name="" ID="{EC0F3FFA-D647-415C-A67B-6C6ABC084457}" ShortID="68440786">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_MeleeEnemy_AttackSlash" ID="{3445F5A1-FB7C-4C23-8C65-E90E55D60DC6}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_MeleeEnemy_HitReact" ID="{28568F9A-F7FE-4313-832B-34B3BB60F7A9}">
+							<ChildrenList>
+								<Action Name="" ID="{E56AF11D-2BA3-4E2B-99AB-1563434C2A1C}" ShortID="305617043">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_MeleeEnemy_HitReacts" ID="{2D21A7D5-FB79-4719-90C0-9ACA8C876D04}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Grenade Enemy" ID="{16AC27FD-CF4E-4F01-AF91-E65053221AD5}" ShortID="520769558">
+					<ChildrenList>
+						<Event Name="SFX_GrenadeEnemy_HitReact" ID="{EC81F258-FC2C-4B93-8B4A-1FB79694CD4B}">
+							<ChildrenList>
+								<Action Name="" ID="{70D2BB58-BC34-49C4-A690-7E6A45543B4D}" ShortID="236739747">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GrenadeEnemy_HitReacts" ID="{2031067B-B8FB-4BBB-B97E-12FA59252A32}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_GrenadeEnemy_Bounce" ID="{314420D9-3A4F-48F2-ACF5-1866EA58779F}">
+							<ChildrenList>
+								<Action Name="" ID="{F846547A-7678-47F2-8D69-0C5652107428}" ShortID="917834092">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GrenadeEnemy_Bounce" ID="{6AB49F16-5785-4F3A-A542-037D971AEB66}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_GrenadeEnemy_Explosion" ID="{7BD1814B-7591-4742-8A55-93D7E52B878E}">
+							<ChildrenList>
+								<Action Name="" ID="{F56684BF-1F4B-41D1-9B3E-8C0FF99422CD}" ShortID="718080674">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GrenadeEnemy_Explosion" ID="{E12EAC5F-0E5D-41A7-93F5-9F1541E31856}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_GrenadeEnemy_Countdown" ID="{63316D07-4863-4E95-9D6C-417A06026974}">
+							<ChildrenList>
+								<Action Name="" ID="{BD80FC19-24CA-4877-95DD-7795521CC52A}" ShortID="430475458">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GrenadeEnemy_Countdown" ID="{93D1797D-E445-4575-A334-07AB4A47C2C1}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_GrenadeEnemy_Launch" ID="{002727A2-2E0A-4EC8-A6AA-5A0ECD268362}">
+							<ChildrenList>
+								<Action Name="" ID="{6F200D81-84F9-41D7-946F-4A61CFCA9B57}" ShortID="854291645">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GrenadeEnemy_Launch" ID="{3086D3C8-9D9A-453A-990C-C80B33DB7E54}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Boss" ID="{A825927F-71B0-4A34-802E-288411F653BF}" ShortID="894857990">
+					<ChildrenList>
+						<Event Name="SFX_Boss_HitReact" ID="{C496E07C-081B-408B-A8D3-BD81999FF2CB}">
+							<ChildrenList>
+								<Action Name="" ID="{861B0BFD-5456-4E0C-9141-FDFE8AFC3A47}" ShortID="225190482">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_HitReacts" ID="{CC05D3A2-03C5-4CEF-B3BA-167AAEBBB85F}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_Boss_ChargeLoop_Start" ID="{5FD5A60E-F145-4D60-A284-6D09AB527AC7}">
+							<ChildrenList>
+								<Action Name="" ID="{1EC3071C-B7DD-498E-A0CD-1FE2F6C60BB5}" ShortID="863305313">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_ChargeLoop" ID="{D0D5CF7D-B175-4975-A572-BC0507283C2C}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_Boss_ChargedAttack" ID="{17BDD34A-228E-4B22-B084-CECC1A03D308}">
+							<ChildrenList>
+								<Action Name="" ID="{975C9F1A-ACFB-4AD2-B1C8-B7FE4DE142F1}" ShortID="736316157">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_ChargedAttack" ID="{2A2CA5D1-E093-41DF-BD56-FF4C06D1F282}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_Boss_Shockwave" ID="{B108810F-81A8-4AEC-A361-C15E6226DF8E}">
+							<ChildrenList>
+								<Action Name="" ID="{2BD78CC1-CF76-4A6F-A361-D59E17E6F1EC}" ShortID="951290983">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_Shockwave" ID="{39BB808E-ECC1-4063-B8BE-60826C9E40B8}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_Boss_AttackSlash" ID="{A75CE5CF-52D3-4880-8961-5E00AF6A8163}">
+							<ChildrenList>
+								<Action Name="" ID="{A46BA97A-A583-4240-817E-97FBAE20DDE7}" ShortID="9096113">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_AttackSlash" ID="{3477C14E-E5DA-4F09-8C72-8E9DD2F939E7}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_Boss_ChargeLoop_Stop" ID="{8BA9A332-CC4C-4A32-A04C-51702A2A34D9}">
+							<ChildrenList>
+								<Action Name="" ID="{C622F4CD-3CC1-41CF-9500-5F5C8595FAFB}" ShortID="737439058">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_ChargeLoop" ID="{D0D5CF7D-B175-4975-A572-BC0507283C2C}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SFX_Boss_AttackSlash_Stop" ID="{A2A8A5A9-568F-4D7A-A282-5C39545D23C3}">
+							<ChildrenList>
+								<Action Name="" ID="{5183BFB2-95CF-47E4-8D51-4CDE63C400E1}" ShortID="707585759">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_Boss_AttackSlash" ID="{3477C14E-E5DA-4F09-8C72-8E9DD2F939E7}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="SFX_Ambience_Start" ID="{F0633BAD-8ECE-44F8-B628-0790A0121241}">
+					<ChildrenList>
+						<Action Name="" ID="{F0AF5765-E46C-4EC4-A345-B8AEEC4FD042}" ShortID="339291864">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Ambience" ID="{38DC1010-C5C1-4873-B9AB-F180C18D7BEA}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="SFX_Ambience_Stop" ID="{C42D077E-DCE9-4FC0-9B17-EC58648CAB33}">
+					<ChildrenList>
+						<Action Name="" ID="{325726D7-34C3-4841-99FB-181DFB35D29E}" ShortID="672631676">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Ambience" ID="{38DC1010-C5C1-4873-B9AB-F180C18D7BEA}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="SFX_GameEnd" ID="{DB031F85-B78F-4C04-B3C0-3E1398050187}" ShortID="225575687">
+					<ChildrenList>
+						<Event Name="SFX_GameEnd_Victory" ID="{4D629964-D60E-4ADE-91A9-1F6D9B957AF0}">
+							<ChildrenList>
+								<Action Name="" ID="{22F7E209-C696-42F4-B752-BEEEB08F33E5}" ShortID="649859024">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GameEnd_Victory" ID="{369D9AD9-C6B1-454E-9E75-27056352F5B1}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

@@ -12,7 +12,7 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>-15</Value>
+												<Value>-20</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -138,6 +138,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="SFX_Land" ID="{4F0DEB8D-D3C6-40DF-A783-40D14A2217C4}" ShortID="214525806">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-14</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
@@ -340,6 +347,821 @@
 								</RandomSequenceContainer>
 							</ChildrenList>
 						</Folder>
+						<Sound Name="SFX_Player_Respawn" ID="{FFEB0D9F-E83D-488B-A474-FA318A637C9F}" ShortID="110417408">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_Player_Respawn" ID="{52219A61-BD6E-4E16-AF92-8052314C168F}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_Player\SFX_Player_Respawn.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="461915591"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_Player_Respawn" ID="{52219A61-BD6E-4E16-AF92-8052314C168F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="SFX_MeleeEnemy" ID="{D12ACA5E-68F5-4A67-BA9E-FF6BAC8478B3}" ShortID="594088548">
+					<ChildrenList>
+						<RandomSequenceContainer Name="SFX_MeleeEnemy_Growl" ID="{C8BA7ECE-2D6F-4D8F-9D63-150EFC9AA9F6}" ShortID="141161912">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-9</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_MeleeEnemy_Growl_1" ID="{8863FCC8-4A22-4105-9FFD-61CCBA830C5B}" ShortID="749307856">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_Growl_1" ID="{C35BE808-F2EE-4D66-BE42-93B7551235E9}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_Growl\SFX_MeleeEnemy_Growl_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="122215529"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_Growl_1" ID="{C35BE808-F2EE-4D66-BE42-93B7551235E9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_MeleeEnemy_Growl_2" ID="{729B31BE-64C2-4125-8662-705F9E0C8D4A}" ShortID="907417325">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_Growl_2" ID="{5D9E16DE-F57A-4AC9-B4A3-A1EFB76D8C50}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_Growl\SFX_MeleeEnemy_Growl_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="256052539"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_Growl_2" ID="{5D9E16DE-F57A-4AC9-B4A3-A1EFB76D8C50}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_MeleeEnemy_Growl_3" ID="{BFFB0802-E187-43AC-B0E7-A617F168EFA2}" ShortID="339019689">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_Growl_3" ID="{0C69A728-0A34-498D-B235-73CF627C2629}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_Growl\SFX_MeleeEnemy_Growl_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="481073895"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_Growl_3" ID="{0C69A728-0A34-498D-B235-73CF627C2629}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="SFX_MeleeEnemy_HitReacts" ID="{2D21A7D5-FB79-4719-90C0-9ACA8C876D04}" ShortID="119035934">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_MeleeEnemy_HitReact_1" ID="{F0753EE8-24A3-45D5-A773-D84B48C69447}" ShortID="252715">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_HitReact_1" ID="{673EC3AA-D083-4889-822E-1FA0B6F1222E}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_HitReacts\SFX_MeleeEnemy_HitReact_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="210189482"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_HitReact_1" ID="{673EC3AA-D083-4889-822E-1FA0B6F1222E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_MeleeEnemy_HitReact_2" ID="{A459191A-A044-4364-9A0A-B881CA4E6FA2}" ShortID="548017621">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_HitReact_2" ID="{81A3F32A-EB2C-4B13-BA7E-FFA81600EF01}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_HitReacts\SFX_MeleeEnemy_HitReact_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="919200156"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_HitReact_2" ID="{81A3F32A-EB2C-4B13-BA7E-FFA81600EF01}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_MeleeEnemy_HitReact_3" ID="{A1F87190-2E7E-49BF-A17A-989FD6FE2A4A}" ShortID="719802794">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_HitReact_3" ID="{7A9E6C98-781C-4445-AE0A-D02501A4095A}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_HitReacts\SFX_MeleeEnemy_HitReact_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="472081429"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_HitReact_3" ID="{7A9E6C98-781C-4445-AE0A-D02501A4095A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="SFX_MeleeEnemy_AttackSlash" ID="{3445F5A1-FB7C-4C23-8C65-E90E55D60DC6}" ShortID="354372858">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_MeleeEnemy_AttackSlash_2" ID="{B4CF0E31-38E4-40CC-ABE5-A97A4CF57762}" ShortID="535112120">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_AttackSlash_2" ID="{E44A7AAF-B631-4C40-8BDB-8D977E90720A}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_AttackSlash\SFX_MeleeEnemy_AttackSlash_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="828048748"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_AttackSlash_2" ID="{E44A7AAF-B631-4C40-8BDB-8D977E90720A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_MeleeEnemy_AttackSlash_1" ID="{DA893D28-4C50-4178-BA03-732728B26DA7}" ShortID="399835915">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_MeleeEnemy_AttackSlash_1" ID="{8FAEA433-4EE9-40F2-9F35-9555E204A581}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_MeleeEnemy\SFX_MeleeEnemy_AttackSlash\SFX_MeleeEnemy_AttackSlash_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="794707953"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_MeleeEnemy_AttackSlash_1" ID="{8FAEA433-4EE9-40F2-9F35-9555E204A581}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="SFX_GrenadeEnemy" ID="{DA0E80F6-9AB3-4937-A997-3721449D9008}" ShortID="1042573244">
+					<ChildrenList>
+						<RandomSequenceContainer Name="SFX_GrenadeEnemy_HitReacts" ID="{2031067B-B8FB-4BBB-B97E-12FA59252A32}" ShortID="519464632">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_GrenadeEnemy_HitReact_2" ID="{160FEE26-EF51-44F3-91BA-42BC2551818D}" ShortID="353199417">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_GrenadeEnemy_HitReact_2" ID="{FE134023-B0CC-4B6E-98F4-6894E94A5151}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_HitReacts\SFX_GrenadeEnemy_HitReact_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="40630911"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_GrenadeEnemy_HitReact_2" ID="{FE134023-B0CC-4B6E-98F4-6894E94A5151}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_GrenadeEnemy_HitReact_1" ID="{241E62FD-9053-4896-AF25-4C744B889360}" ShortID="790760106">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_GrenadeEnemy_HitReact_1" ID="{F25F3606-94B1-4999-A7CF-2E85DCBE6809}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_HitReacts\SFX_GrenadeEnemy_HitReact_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="337671024"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_GrenadeEnemy_HitReact_1" ID="{F25F3606-94B1-4999-A7CF-2E85DCBE6809}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_GrenadeEnemy_HitReact_3" ID="{B80D6723-5C54-41E7-A4CD-37C7C7B58F1D}" ShortID="917169922">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_GrenadeEnemy_HitReact_3" ID="{4C111264-DFC9-44FD-945C-A5F7BACA758D}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_HitReacts\SFX_GrenadeEnemy_HitReact_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="121494544"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_GrenadeEnemy_HitReact_3" ID="{4C111264-DFC9-44FD-945C-A5F7BACA758D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<Sound Name="SFX_GrenadeEnemy_Countdown" ID="{93D1797D-E445-4575-A334-07AB4A47C2C1}" ShortID="56446895">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_GrenadeEnemy_Countdown" ID="{4BA24F75-BFE5-420D-AF34-A1ADFC3D3A53}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_Countdown.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="196899864"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_GrenadeEnemy_Countdown" ID="{4BA24F75-BFE5-420D-AF34-A1ADFC3D3A53}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_GrenadeEnemy_Explosion" ID="{E12EAC5F-0E5D-41A7-93F5-9F1541E31856}" ShortID="124936298">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_GrenadeEnemy_Explosion" ID="{CC6294E9-FDE4-44BE-916E-ACB39DF54025}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_Explosion.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="562014397"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_GrenadeEnemy_Explosion" ID="{CC6294E9-FDE4-44BE-916E-ACB39DF54025}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_GrenadeEnemy_Bounce" ID="{6AB49F16-5785-4F3A-A542-037D971AEB66}" ShortID="801386380">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_GrenadeEnemy_Bounce" ID="{8518EC7E-EDC7-4EC0-BE56-F442BB3E7203}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_Bounce.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="780941809"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_GrenadeEnemy_Bounce" ID="{8518EC7E-EDC7-4EC0-BE56-F442BB3E7203}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_GrenadeEnemy_Launch" ID="{3086D3C8-9D9A-453A-990C-C80B33DB7E54}" ShortID="873597587">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_GrenadeEnemy_Launch" ID="{7DAAAE05-66F3-4B83-83A3-981682083D18}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_GrenadeEnemy\SFX_GrenadeEnemy_Launch.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="679167968"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_GrenadeEnemy_Launch" ID="{7DAAAE05-66F3-4B83-83A3-981682083D18}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="SFX_Boss" ID="{D7D232A2-280C-45F7-B782-50D6F1A1EAB3}" ShortID="919028833">
+					<ChildrenList>
+						<RandomSequenceContainer Name="SFX_Boss_AttackSlash" ID="{3477C14E-E5DA-4F09-8C72-8E9DD2F939E7}" ShortID="475151047">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Boss_AttackSlash_1" ID="{EA818183-BBA9-4C50-97E7-8C36D5DF1FF7}" ShortID="80929565">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Boss_AttackSlash_1" ID="{3191C418-49F1-481C-8429-7180C8048730}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Boss\SFX_Boss_AttackSlash\SFX_Boss_AttackSlash_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="768634706"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Boss_AttackSlash_1" ID="{3191C418-49F1-481C-8429-7180C8048730}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Boss_AttackSlash_2" ID="{A651786F-F394-4BE5-A049-B154DD79C79B}" ShortID="122513787">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Boss_AttackSlash_2" ID="{FD9F3FE2-4331-48DE-B4C9-7559950A8703}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Boss\SFX_Boss_AttackSlash\SFX_Boss_AttackSlash_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="267761077"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Boss_AttackSlash_2" ID="{FD9F3FE2-4331-48DE-B4C9-7559950A8703}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Boss_AttackSlash_3" ID="{C90BE549-508F-44AC-93A0-C95CFAB176C9}" ShortID="978025936">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Boss_AttackSlash_3" ID="{5D868E3C-6199-4F03-BABA-56DA488FE75C}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Boss\SFX_Boss_AttackSlash\SFX_Boss_AttackSlash_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="877505880"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Boss_AttackSlash_3" ID="{5D868E3C-6199-4F03-BABA-56DA488FE75C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="SFX_Boss_HitReacts" ID="{CC05D3A2-03C5-4CEF-B3BA-167AAEBBB85F}" ShortID="155518940">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Boss_HitReact_1" ID="{F28641EE-9ED9-4501-973C-4FA96920595D}" ShortID="524534237">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Boss_HitReact_1" ID="{94BE8226-3D4D-4053-9E3A-5CC790CB6252}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Boss\SFX_Boss_HitReact\SFX_Boss_HitReact_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="3116623"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Boss_HitReact_1" ID="{94BE8226-3D4D-4053-9E3A-5CC790CB6252}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Boss_HitReact_2" ID="{94CB2D51-4873-48B1-BA8F-E84BC7836044}" ShortID="448421166">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Boss_HitReact_2" ID="{8F59F140-9213-4635-8069-2B787D7FFA98}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Boss\SFX_Boss_HitReact\SFX_Boss_HitReact_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="421802078"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Boss_HitReact_2" ID="{8F59F140-9213-4635-8069-2B787D7FFA98}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Boss_HitReact_3" ID="{95C1F4CF-4BB8-4441-8C62-0F2787D69B3E}" ShortID="1002206719">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Boss_HitReact_3" ID="{F3F971C5-6F61-48B7-865F-50BEC225E79D}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Boss\SFX_Boss_HitReact\SFX_Boss_HitReact_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="166131632"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Boss_HitReact_3" ID="{F3F971C5-6F61-48B7-865F-50BEC225E79D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<Sound Name="SFX_Boss_ChargedAttack" ID="{2A2CA5D1-E093-41DF-BD56-FF4C06D1F282}" ShortID="827809940">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_Boss_ChargedAttack" ID="{6C6D4D55-8810-4D3B-AC2D-DD5DD8610E1D}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_Boss\SFX_Boss_ChargedAttack\SFX_Boss_ChargedAttack.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1024331828"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_Boss_ChargedAttack" ID="{6C6D4D55-8810-4D3B-AC2D-DD5DD8610E1D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Boss_ChargeLoop" ID="{D0D5CF7D-B175-4975-A572-BC0507283C2C}" ShortID="646624412">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_Boss_ChargeLoop" ID="{B3DF3606-6AC2-4321-937F-EA3A7C187F5C}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.69912"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.402"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.13018"/>
+										<Property Name="TrimEnd" Type="Real64" Value="3.13051"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFX_Boss\SFX_Boss_ChargedAttack\SFX_Boss_ChargeLoop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1034267799"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_Boss_ChargeLoop" ID="{B3DF3606-6AC2-4321-937F-EA3A7C187F5C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Boss_Shockwave" ID="{39BB808E-ECC1-4063-B8BE-60826C9E40B8}" ShortID="816140535">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_Boss_Shockwave" ID="{37F77074-5A75-43AF-8D88-659AF896EC7D}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_Boss\SFX_Boss_ChargedAttack\SFX_Boss_Shockwave.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="668806896"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_Boss_Shockwave" ID="{37F77074-5A75-43AF-8D88-659AF896EC7D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Sound Name="SFX_Ambience" ID="{38DC1010-C5C1-4873-B9AB-F180C18D7BEA}" ShortID="924266371">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-28</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SFX_Ambience" ID="{E5B08B56-7D00-4DBE-A3BA-5E141DDC22C4}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="4"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>SFX_Ambience.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="686573014"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SFX_Ambience" ID="{E5B08B56-7D00-4DBE-A3BA-5E141DDC22C4}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Folder Name="SFX_GameEnd" ID="{97F55F21-B907-4852-B396-9C500CBAD141}" ShortID="654071522">
+					<ChildrenList>
+						<Sound Name="SFX_GameEnd_Victory" ID="{369D9AD9-C6B1-454E-9E75-27056352F5B1}" ShortID="713282248">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-13</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_GameEnd_Victory" ID="{895C82D2-41CB-41EC-98FB-F1DAB5D1D447}">
+									<Language>SFX</Language>
+									<AudioFile>SFX_GameEnd\SFX_GameEnd_Victory.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="423475517"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_GameEnd_Victory" ID="{895C82D2-41CB-41EC-98FB-F1DAB5D1D447}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

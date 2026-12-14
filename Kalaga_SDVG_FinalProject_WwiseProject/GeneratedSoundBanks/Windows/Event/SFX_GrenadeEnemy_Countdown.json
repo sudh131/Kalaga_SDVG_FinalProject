@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{63316D07-4863-4E95-9D6C-417A06026974}",
     "Language": "SFX",
-    "Hash": "{D24C6A03-9AA9-69DE-19AA-BFD79E1F066E}",
+    "Hash": "{07EF9AA8-64FF-B376-18F2-E8CC6218D08F}",
     "ObjectPath": "SFX_GrenadeEnemy_Countdown",
     "ShortName": "SFX_GrenadeEnemy_Countdown",
     "Path": "Event/SFX_GrenadeEnemy_Countdown.bnk",
@@ -44,6 +44,6 @@
     ]
    }
   ],
-  "FileHash": "{635BBA2B-BB59-7972-E78B-469B4F24442D}"
+  "FileHash": "{8AFF9463-50C2-309F-48CB-59AE105EF05C}"
  }
 }

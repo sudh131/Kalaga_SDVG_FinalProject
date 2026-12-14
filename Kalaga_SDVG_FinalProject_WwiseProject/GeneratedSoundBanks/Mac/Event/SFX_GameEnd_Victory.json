@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2855960801",
+    "Type": "Event",
+    "GUID": "{4D629964-D60E-4ADE-91A9-1F6D9B957AF0}",
+    "Language": "SFX",
+    "Hash": "{2D1D0275-F8DC-74AB-0AC3-55935EF1482A}",
+    "ObjectPath": "SFX_GameEnd_Victory",
+    "ShortName": "SFX_GameEnd_Victory",
+    "Path": "Event/SFX_GameEnd_Victory.bnk",
+    "Media": [
+     {
+      "Id": "423475517",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GameEnd\\SFX_GameEnd_Victory.wav",
+      "Path": "Media/423475517.wem",
+      "CachePath": "C3/{C321D43D-7AD9-D7C2-DD45-5C861D6ACC83}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2855960801",
+      "Name": "SFX_GameEnd_Victory",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX_GameEnd\\SFX_GameEnd_Victory",
+      "GUID": "{4D629964-D60E-4ADE-91A9-1F6D9B957AF0}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "11.736896",
+      "DurationMax": "11.736896",
+      "MediaRefs": [
+       {
+        "Id": "423475517"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{D00AF4DF-AF38-41A8-A7E4-3DF276E509C5}"
+ }
+}
