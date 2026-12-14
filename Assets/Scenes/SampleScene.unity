@@ -22539,6 +22539,10 @@ MonoBehaviour:
   levelMusic: {fileID: 8300000, guid: 07a00d8d3606b4478b17d21b99a14f41, type: 3}
   levelMusicVolume: 0
   ambience: {fileID: 8300000, guid: 025c3983dae584f788fefc085337c1fb, type: 3}
+  SFX_Ambience_Start:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 812c0033f4aa74179be1a8da5c523f79, type: 2}
   ambienceVolume: 0.5
   fadeDuration: 1.5
   stingerFadeOut: 0.3
@@ -22547,6 +22551,10 @@ MonoBehaviour:
   eliminationCueVolume: 1
   eliminationFadeOut: 0.35
   respawnCue: {fileID: 8300000, guid: 75c5ed4e9167e426e92e7f855a675b3b, type: 3}
+  SFX_Player_Respawn:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 037452222ba034dc39e0bf65d657ac66, type: 2}
   respawnCueVolume: 1
   respawnFadeIn: 0.8
 --- !u!1 &1608813495

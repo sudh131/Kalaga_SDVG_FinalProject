@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2063423027",
+    "Type": "Event",
+    "GUID": "{9B58E9AE-2CAD-470F-84C9-83AF69D12508}",
+    "Language": "SFX",
+    "Hash": "{2BF3CE2F-DAB4-1057-C3E5-E3F3879572F6}",
+    "ObjectPath": "SFX_Player_Respawn",
+    "ShortName": "SFX_Player_Respawn",
+    "Path": "Event/SFX_Player_Respawn.bnk",
+    "Media": [
+     {
+      "Id": "461915591",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Player\\SFX_Player_Respawn.wav",
+      "Path": "Media/461915591.wem",
+      "CachePath": "E4/{E45BB1D3-013D-C46D-526D-B7947659AC67}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2063423027",
+      "Name": "SFX_Player_Respawn",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\SFX_Player_Respawn",
+      "GUID": "{9B58E9AE-2CAD-470F-84C9-83AF69D12508}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "3",
+      "DurationMax": "3",
+      "MediaRefs": [
+       {
+        "Id": "461915591"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{C160ABB0-B69B-7F12-63E1-0E538F7FE2DB}"
+ }
+}

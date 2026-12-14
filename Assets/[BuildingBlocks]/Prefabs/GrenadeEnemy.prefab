@@ -56,7 +56,7 @@ MonoBehaviour:
   m_Intensity: 3
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 51d7fb60
+  m_ApplyToSortingLayers: 51d7fb60i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -71,6 +71,9 @@ MonoBehaviour:
   m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
   m_LocalBounds:
     m_Center: {x: 0, y: -0.00000011920929, z: 0}
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
@@ -365,6 +368,7 @@ MonoBehaviour:
     regenDelay: 0
   onEliminated: 2
   delay: 0
+  controlDelayAfterRespawn: 0
   isMovementEnabled: 1
   isTargetingEnabled: 1
   isAttackEnabled: 1
@@ -594,6 +598,10 @@ MonoBehaviour:
   explodeVfxPrefab: {fileID: 4863584359085151296, guid: 467721fc823dc42198897538cce9785a, type: 3}
   audioSource: {fileID: 3182225733411466493}
   launchClip: {fileID: 8300000, guid: cc3aacfa4f1954629ac4a0281d1a3704, type: 3}
+  SFX_GrenadeEnemy_Launch:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: d797663688c7040698502a1256c4d063, type: 2}
   launchVolume: 1
   pitchVariation: 0.08
   drawTrajectoryGizmo: 1
@@ -622,6 +630,18 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 9a7b7f7bdc67f4b58b996997cf474971, type: 3}
   eliminationVolume: 1
   pitchVariation: 0.08
+  SFX_MeleeEnemy_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+  SFX_Boss_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+  SFX_GrenadeEnemy_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: ca0e8883d70bf4ca4b13b31ed9fef261, type: 2}
 --- !u!1 &9135822876142795168
 GameObject:
   m_ObjectHideFlags: 0

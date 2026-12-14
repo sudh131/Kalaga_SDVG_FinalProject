@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2063423027	SFX_Player_Respawn			\Default Work Unit\Player\SFX_Player_Respawn	
+

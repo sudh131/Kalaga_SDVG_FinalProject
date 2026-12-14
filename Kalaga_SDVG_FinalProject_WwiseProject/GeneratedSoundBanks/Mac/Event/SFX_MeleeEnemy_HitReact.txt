@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	4195469684	SFX_MeleeEnemy_HitReact			\Default Work Unit\Melee Enemy\SFX_MeleeEnemy_HitReact	
+

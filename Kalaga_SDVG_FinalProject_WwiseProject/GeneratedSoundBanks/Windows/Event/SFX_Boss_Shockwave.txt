@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	671260790	SFX_Boss_Shockwave			\Default Work Unit\Boss\SFX_Boss_Shockwave	
+

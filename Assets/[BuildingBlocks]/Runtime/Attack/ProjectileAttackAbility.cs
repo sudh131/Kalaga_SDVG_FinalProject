@@ -65,9 +65,14 @@ namespace Blocks.Attack
                  "lives on the projectile prefab instead, on its Projectile Feedback component.")]
         [SerializeField] AudioSource audioSource;
         [Tooltip("Played the moment the projectile launches, alongside the Launch Vfx.")]
+
+        //----------------------------------------------Grenade Launch SFX-----------------------------------------
         [SerializeField] AudioClip launchClip;
         [Tooltip("1 is the clip's own level; above that boosts it. Effect recordings are usually mastered far " +
                  "quieter than music, so they need the boost to be heard at all.")]
+
+        public AK.Wwise.Event SFX_GrenadeEnemy_Launch;
+
         [SerializeField, Range(0f, 5f)] float launchVolume = 2.5f;
         [Tooltip("Each launch is pitched up or down by up to this much, so repeats don't sound identical. " +
                  "0 = no variation.")]
@@ -140,6 +145,8 @@ namespace Blocks.Attack
             SpawnVfx(launchVfxPrefab, origin);
             m_Audio.Play(launchClip, launchVolume);
             m_Pool.Fire(origin, velocity, damage, BuildSettings());
+
+            SFX_GrenadeEnemy_Launch.Post(gameObject);
         }
 
         protected override void CancelAttack()

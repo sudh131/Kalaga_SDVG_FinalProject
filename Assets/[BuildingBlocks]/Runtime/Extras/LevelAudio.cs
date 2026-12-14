@@ -25,8 +25,13 @@ namespace Blocks.Extras
         [SerializeField] AudioClip levelMusic;
         [SerializeField, Range(0f, 1f)] float levelMusicVolume = 1f;
 
+        
+        //------------------------Ambience---------------------------------
         [Header("Ambience")]
         [SerializeField] AudioClip ambience;
+
+        public AK.Wwise.Event SFX_Ambience_Start;
+
         [SerializeField, Range(0f, 1f)] float ambienceVolume = 1f;
 
         [Header("Fades")]
@@ -39,13 +44,20 @@ namespace Blocks.Extras
         [Tooltip("The player. Drag them in and the music drops when they are eliminated, then comes back when they respawn. Leave empty to keep the music playing through it.")]
         [SerializeField] BuildingBlocksCharacter player;
         [Tooltip("Played once when the player is eliminated — the 'you died' sting. This is the musical cue; the character's own grunt belongs on its Hit Feedback component instead.")]
+        
+        //------------------------------------------Death Stinger--------------------------------------------
         [SerializeField] AudioClip eliminationCue;
         [Tooltip("Trim for the elimination cue. This can only turn a clip down, never up — so use a mastered sting here. A raw effect recording peaks far below the music and will be buried even at 1.")]
         [SerializeField, Range(0f, 1f)] float eliminationCueVolume = 0.5f;
         [Tooltip("Seconds to fade the music out once the player is eliminated. Keep it short so the cue reads over the silence.")]
         [SerializeField, Min(0f)] float eliminationFadeOut = 0.35f;
         [Tooltip("Played once when the player respawns, as the music comes back.")]
+       
+        //-------------------------------------Respawn SFX--------------------------------------------------
         [SerializeField] AudioClip respawnCue;
+
+        public AK.Wwise.Event SFX_Player_Respawn;
+
         [Tooltip("Trim for the respawn cue. Same as above — it only turns the clip down, so a quiet effect recording won't be lifted over the music.")]
         [SerializeField, Range(0f, 1f)] float respawnCueVolume = 0.5f;
         [Tooltip("Seconds to fade the music back in on respawn.")]
@@ -89,6 +101,8 @@ namespace Blocks.Extras
             m_RequestedVolume = levelMusicVolume;
             m_MusicTargetVolume = levelMusicVolume;
             Play(m_MusicSource, levelMusic, levelMusicVolume);
+
+            SFX_Ambience_Start.Post(gameObject);
         }
 
         void OnEnable()
@@ -174,6 +188,8 @@ namespace Blocks.Extras
         {
             PlayCue(respawnCue, respawnCueVolume);
             ResumeMusic(respawnFadeIn);
+
+            SFX_Player_Respawn.Post(gameObject);
         }
 
         // Fades the music out and keeps it out: music requests still arrive while the player is down

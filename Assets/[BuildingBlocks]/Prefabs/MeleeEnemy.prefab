@@ -258,6 +258,7 @@ MonoBehaviour:
     regenDelay: 0
   onEliminated: 2
   delay: 0
+  controlDelayAfterRespawn: 0
   isMovementEnabled: 1
   isTargetingEnabled: 1
   isAttackEnabled: 1
@@ -266,6 +267,8 @@ MonoBehaviour:
   maxFallSpeed: 53
   groundSlopeLimit: 45
   wallSlopeLimit: 45
+  canBeStoodOn: 0
+  pushOffSpeed: 9
   targetingMode: 1
   targetTag: Player
   targetRadius: 6
@@ -378,8 +381,16 @@ MonoBehaviour:
   hitVfxPrefab: {fileID: 8375595911751821545, guid: 03fda2a232aca43e79e86d63832f9856, type: 3}
   audioSource: {fileID: 7228192414666918238}
   growlClip: {fileID: 8300000, guid: d17f065f0867246a284801d47ba0b974, type: 3}
+  SFX_MeleeEnemy_Growl:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e13087ef7fc25495d84eccf459d622bd, type: 2}
   growlVolume: 1
   hitClip: {fileID: 8300000, guid: 25b90b2dc2bf94176b312645b5d542a3, type: 3}
+  SFX_MeleeEnemy_AttackSlash:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: a20f2406fd04841708122cb76170e13a, type: 2}
   hitVolume: 1
   pitchVariation: 0.08
 --- !u!82 &7228192414666918238
@@ -501,3 +512,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 9c4bc94bf21824d74b75d41b97126f79, type: 3}
   eliminationVolume: 1
   pitchVariation: 0.08
+  SFX_MeleeEnemy_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 7378fed08155841e8a04695dcb8b52c1, type: 2}

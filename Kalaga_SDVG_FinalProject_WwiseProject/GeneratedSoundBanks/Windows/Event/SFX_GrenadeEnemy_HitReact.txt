@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	425468558	SFX_GrenadeEnemy_HitReact			\Default Work Unit\Grenade Enemy\SFX_GrenadeEnemy_HitReact	
+

@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3580581660",
+    "Type": "Event",
+    "GUID": "{A75CE5CF-52D3-4880-8961-5E00AF6A8163}",
+    "Language": "SFX",
+    "Hash": "{914F5868-2FF2-829A-373D-A30401F75DC9}",
+    "ObjectPath": "SFX_Boss_AttackSlash",
+    "ShortName": "SFX_Boss_AttackSlash",
+    "Path": "Event/SFX_Boss_AttackSlash.bnk",
+    "Media": [
+     {
+      "Id": "267761077",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_AttackSlash\\SFX_Boss_AttackSlash_2.wav",
+      "Path": "Media/267761077.wem",
+      "CachePath": "FF/{FFF05B23-8725-9392-596B-01A81102E077}.wem"
+     },
+     {
+      "Id": "768634706",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_AttackSlash\\SFX_Boss_AttackSlash_1.wav",
+      "Path": "Media/768634706.wem",
+      "CachePath": "E9/{E9C77D78-F8B3-65B9-FDFE-5CB0C9B881F6}.wem"
+     },
+     {
+      "Id": "877505880",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_AttackSlash\\SFX_Boss_AttackSlash_3.wav",
+      "Path": "Media/877505880.wem",
+      "CachePath": "27/{27AAC814-1383-149E-6767-07D78BFFEAA7}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3580581660",
+      "Name": "SFX_Boss_AttackSlash",
+      "ObjectPath": "\\Events\\Default Work Unit\\Boss\\SFX_Boss_AttackSlash",
+      "GUID": "{A75CE5CF-52D3-4880-8961-5E00AF6A8163}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "267761077"
+       },
+       {
+        "Id": "768634706"
+       },
+       {
+        "Id": "877505880"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{775C7C31-B007-0A5B-FD68-408A911AD137}"
+ }
+}

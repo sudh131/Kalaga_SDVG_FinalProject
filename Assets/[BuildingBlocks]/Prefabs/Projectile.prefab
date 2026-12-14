@@ -56,7 +56,7 @@ MonoBehaviour:
   m_Intensity: 7.32
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: b9adcd140000000045daeb0151d7fb605bc3b06e
+  m_ApplyToSortingLayers: b9adcd140000000045daeb0151d7fb605bc3b06ei
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -71,6 +71,9 @@ MonoBehaviour:
   m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
   m_LocalBounds:
     m_Center: {x: 0, y: -0.00000011920929, z: 0}
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
@@ -294,10 +297,18 @@ MonoBehaviour:
   outputGroup: {fileID: 5059764253823724997, guid: 93ecc3ce3e633438296f94114b1bd2eb, type: 2}
   bounceClips:
   - {fileID: 8300000, guid: 6820e3b8c719f41b1a34eecc72291edb, type: 3}
+  SFX_GrenadeEnemy_Bounce:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: b681db7a5becf496abd181db80232df8, type: 2}
   bounceVolume: 1
   minBounceSpeed: 1.5
   minBounceInterval: 0.06
   countdownClip: {fileID: 8300000, guid: ba4dbb83cd47b4ff4ba7224f5d5ddedc, type: 3}
+  SFX_GrenadeEnemy_Countdown:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 2fc53c3c97dd7424c927b25e5d99fcda, type: 2}
   countdownVolume: 1
   countdownLeadTime: 0
   flickerLeadTime: 1
@@ -306,5 +317,9 @@ MonoBehaviour:
   flickerEndRate: 14
   flickerLightBoost: 1.6
   explodeClip: {fileID: 8300000, guid: e55f9b9baefe84c4cabd0b33488adf26, type: 3}
+  SFX_GrenadeEnemy_Explosion:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: c0fb16bcab9864fa3bd3694cd9a7f50c, type: 2}
   explodeVolume: 1
   pitchVariation: 0.08

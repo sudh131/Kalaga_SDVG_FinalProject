@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{9A74145C-17CE-4F82-B805-D4CF061F8547}",
     "Language": "SFX",
-    "Hash": "{0E68FA71-B0CB-97C9-0213-2CB71AA196BD}",
+    "Hash": "{DC152E17-6121-F402-C5F7-DC96A0CB6BA1}",
     "ObjectPath": "SFX_Player_Footstep",
     "ShortName": "SFX_Player_Footstep",
     "Path": "Event/SFX_Player_Footstep.bnk",
@@ -80,6 +80,6 @@
     ]
    }
   ],
-  "FileHash": "{404FBAD7-5E42-AD6D-8C4E-18DD057EE153}"
+  "FileHash": "{CB9C0E61-01CA-04D2-7822-7E9279942823}"
  }
 }

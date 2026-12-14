@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1078565079",
+    "Type": "Event",
+    "GUID": "{17BDD34A-228E-4B22-B084-CECC1A03D308}",
+    "Language": "SFX",
+    "Hash": "{20CB20F9-59B9-77F4-EFAF-32D4FE492442}",
+    "ObjectPath": "SFX_Boss_ChargedAttack",
+    "ShortName": "SFX_Boss_ChargedAttack",
+    "Path": "Event/SFX_Boss_ChargedAttack.bnk",
+    "Media": [
+     {
+      "Id": "1024331828",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_ChargedAttack\\SFX_Boss_ChargedAttack.wav",
+      "Path": "Media/1024331828.wem",
+      "CachePath": "5A/{5AB28A5C-4198-3D42-A140-51878913AD0F}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1078565079",
+      "Name": "SFX_Boss_ChargedAttack",
+      "ObjectPath": "\\Events\\Default Work Unit\\Boss\\SFX_Boss_ChargedAttack",
+      "GUID": "{17BDD34A-228E-4B22-B084-CECC1A03D308}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "1.21875",
+      "DurationMax": "1.21875",
+      "MediaRefs": [
+       {
+        "Id": "1024331828"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{E84148CC-3F4C-C053-21DF-8A6429496DB5}"
+ }
+}

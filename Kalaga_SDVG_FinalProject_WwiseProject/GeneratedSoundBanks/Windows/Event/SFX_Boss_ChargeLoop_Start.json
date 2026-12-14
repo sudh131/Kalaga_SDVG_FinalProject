@@ -1,0 +1,47 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "976172078",
+    "Type": "Event",
+    "GUID": "{5FD5A60E-F145-4D60-A284-6D09AB527AC7}",
+    "Language": "SFX",
+    "Hash": "{413F8502-D277-E5BA-ED9B-BED0511C33A8}",
+    "ObjectPath": "SFX_Boss_ChargeLoop_Start",
+    "ShortName": "SFX_Boss_ChargeLoop_Start",
+    "Path": "Event/SFX_Boss_ChargeLoop_Start.bnk",
+    "Media": [
+     {
+      "Id": "1034267799",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_ChargedAttack\\SFX_Boss_ChargeLoop.wav",
+      "Path": "Media/1034267799.wem",
+      "CachePath": "35/{350F4260-AD01-B019-9AA3-4828DC8460ED}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "976172078",
+      "Name": "SFX_Boss_ChargeLoop_Start",
+      "ObjectPath": "\\Events\\Default Work Unit\\Boss\\SFX_Boss_ChargeLoop_Start",
+      "GUID": "{5FD5A60E-F145-4D60-A284-6D09AB527AC7}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1034267799"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{EEC5F8CB-D28A-658D-2BA4-BC1D612457D9}"
+ }
+}

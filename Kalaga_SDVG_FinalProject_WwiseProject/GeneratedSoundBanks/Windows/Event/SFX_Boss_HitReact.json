@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1266027681",
+    "Type": "Event",
+    "GUID": "{C496E07C-081B-408B-A8D3-BD81999FF2CB}",
+    "Language": "SFX",
+    "Hash": "{96CF3F43-343C-4930-C795-7278279F946C}",
+    "ObjectPath": "SFX_Boss_HitReact",
+    "ShortName": "SFX_Boss_HitReact",
+    "Path": "Event/SFX_Boss_HitReact.bnk",
+    "Media": [
+     {
+      "Id": "3116623",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_HitReact\\SFX_Boss_HitReact_1.wav",
+      "Path": "Media/3116623.wem",
+      "CachePath": "45/{456A4F6C-5AA0-11BB-9444-8F4285719AB2}.wem"
+     },
+     {
+      "Id": "166131632",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_HitReact\\SFX_Boss_HitReact_3.wav",
+      "Path": "Media/166131632.wem",
+      "CachePath": "3B/{3BD00569-BE90-BA10-F676-7099D9335224}.wem"
+     },
+     {
+      "Id": "421802078",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_HitReact\\SFX_Boss_HitReact_2.wav",
+      "Path": "Media/421802078.wem",
+      "CachePath": "57/{57DC59BC-9C19-2DB6-C698-A9F56DAEED4E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1266027681",
+      "Name": "SFX_Boss_HitReact",
+      "ObjectPath": "\\Events\\Default Work Unit\\Boss\\SFX_Boss_HitReact",
+      "GUID": "{C496E07C-081B-408B-A8D3-BD81999FF2CB}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.9375",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "3116623"
+       },
+       {
+        "Id": "166131632"
+       },
+       {
+        "Id": "421802078"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{BCEFDD69-D307-0074-57E7-15CEB750A4EB}"
+ }
+}

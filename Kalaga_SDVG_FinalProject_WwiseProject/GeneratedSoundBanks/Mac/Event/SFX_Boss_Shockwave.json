@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "671260790",
+    "Type": "Event",
+    "GUID": "{B108810F-81A8-4AEC-A361-C15E6226DF8E}",
+    "Language": "SFX",
+    "Hash": "{E0B40E08-4C54-1716-37C3-3F1F032D02ED}",
+    "ObjectPath": "SFX_Boss_Shockwave",
+    "ShortName": "SFX_Boss_Shockwave",
+    "Path": "Event/SFX_Boss_Shockwave.bnk",
+    "Media": [
+     {
+      "Id": "668806896",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_Boss\\SFX_Boss_ChargedAttack\\SFX_Boss_Shockwave.wav",
+      "Path": "Media/668806896.wem",
+      "CachePath": "CE/{CE898F3E-BA46-61DC-759C-20053F7E28C2}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "671260790",
+      "Name": "SFX_Boss_Shockwave",
+      "ObjectPath": "\\Events\\Default Work Unit\\Boss\\SFX_Boss_Shockwave",
+      "GUID": "{B108810F-81A8-4AEC-A361-C15E6226DF8E}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "2.625",
+      "DurationMax": "2.625",
+      "MediaRefs": [
+       {
+        "Id": "668806896"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{86EC38C4-83EE-DB18-0650-A1BF709B5304}"
+ }
+}

@@ -31,11 +31,16 @@ namespace Blocks.GameFeel
                  "Left empty they go straight to the master, where the SFX volume no longer reaches them.")]
         [SerializeField] AudioMixerGroup outputGroup;
 
+        
+        //--------------------------------------Bounce SFX----------------------------------------------
         [Header("Bounce")]
         [Tooltip("Played every time the projectile hits a surface. One is picked at random per bounce, so a " +
                  "grenade that skips a few times doesn't sound looped. A single clip plays every time. Only " +
                  "projectiles that physically bounce make this sound — a fused shot that doesn't stick on impact.")]
         [SerializeField] AudioClip[] bounceClips;
+
+        public AK.Wwise.Event SFX_GrenadeEnemy_Bounce;
+
         [Tooltip("1 is the clip's own level; above that boosts it. Effect recordings are usually mastered far " +
                  "quieter than music, so they need the boost to be heard at all.")]
         [SerializeField, Range(0f, 5f)] float bounceVolume = 2.5f;
@@ -46,9 +51,14 @@ namespace Blocks.GameFeel
                  "rolling down a slope.")]
         [SerializeField, Min(0f)] float minBounceInterval = 0.06f;
 
+        
+        //-----------------------------------Countdown SFX--------------------------------------------
         [Header("Fuse Countdown")]
         [Tooltip("Played in the run-up to the explosion. Only used when the firing ability sets a Fuse Time.")]
         [SerializeField] AudioClip countdownClip;
+
+        public AK.Wwise.Event SFX_GrenadeEnemy_Countdown;
+
         [SerializeField, Range(0f, 5f)] float countdownVolume = 2.5f;
         [Tooltip("Seconds before the explosion that the countdown starts. 0 = the clip's own length, so it " +
                  "finishes exactly as the projectile explodes.")]
@@ -71,9 +81,14 @@ namespace Blocks.GameFeel
                  "1 = colour only, no brightness change.")]
         [SerializeField, Min(0f)] float flickerLightBoost = 1.6f;
 
+        
+        //-----------------------------------Explosion SFX-------------------------------------------
         [Header("Explosion")]
         [Tooltip("Played where the projectile detonates.")]
         [SerializeField] AudioClip explodeClip;
+
+        public AK.Wwise.Event SFX_GrenadeEnemy_Explosion;
+
         [SerializeField, Range(0f, 5f)] float explodeVolume = 2.5f;
 
         [Header("Variation")]
@@ -168,6 +183,8 @@ namespace Blocks.GameFeel
             {
                 m_HasCountdownPlayed = true;
                 m_CountdownSource.PlayOneShot(countdownClip, countdownVolume);
+
+                SFX_GrenadeEnemy_Countdown.Post(gameObject);
             }
 
             UpdateFlicker();
@@ -210,6 +227,8 @@ namespace Blocks.GameFeel
             AudioClip clip = m_Audio.PickRandom(bounceClips);
             if (clip == null) return;
 
+            SFX_GrenadeEnemy_Bounce.Post(gameObject);
+
             m_LastBounceTime = Time.unscaledTime;
             m_Audio.Play(clip, bounceVolume);
         }
@@ -223,6 +242,8 @@ namespace Blocks.GameFeel
             // playing on it, so the explosion plays on a throwaway object that outlives the shot. Pitch 1:
             // unlike the bounces, the blast is the same sound every time.
             m_Audio.PlayDetached(explodeClip, explodeVolume, 1f, outputGroup, transform.position);
+
+            SFX_GrenadeEnemy_Explosion.Post(gameObject);
         }
 
         void UpdateFlicker()

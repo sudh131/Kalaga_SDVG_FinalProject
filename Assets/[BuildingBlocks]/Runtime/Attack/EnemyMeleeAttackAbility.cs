@@ -34,14 +34,19 @@ namespace Blocks.Attack
         //-----------------------------------------------Growl SFX-------------------------------------------------------
         [SerializeField] AudioClip growlClip;
 
-        //public AK.Wwise.Event SFX_MeleeEnemy_Growl;
+        public AK.Wwise.Event SFX_MeleeEnemy_Growl;
 
         [Tooltip("1 is the clip's own level; above that boosts it. Effect recordings are usually mastered far " +
                  "quieter than music, so they need the boost to be heard at all.")]
         [SerializeField, Range(0f, 5f)] float growlVolume = 2.5f;
         [Tooltip("Played when the strike connects — the counterpart to Hit Vfx Prefab. A swing that misses " +
                  "stays silent.")]
+
+        //--------------------------------------------------Attack Slash SFX---------------------------------------------
         [SerializeField] AudioClip hitClip;
+
+        public AK.Wwise.Event SFX_MeleeEnemy_AttackSlash;
+
         [SerializeField, Range(0f, 5f)] float hitVolume = 2.5f;
         [Tooltip("Each sound is pitched up or down by up to this much, so repeats don't sound identical. " +
                  "0 = no variation.")]
@@ -88,6 +93,9 @@ namespace Blocks.Attack
             Character.FaceTarget();
             Character.NotifyAttackPerformed();
             m_Audio.Play(growlClip, growlVolume);
+
+            SFX_MeleeEnemy_Growl.Post(gameObject);
+
             if (movementLockTime > 0f) Character.LockAttackMovement(movementLockTime);
 
             // A zero windup strikes on the same frame the swing starts.
@@ -106,6 +114,8 @@ namespace Blocks.Attack
 
             SpawnHitVfx(hitVfxPrefab, m_HitPoints);
             m_Audio.Play(hitClip, hitVolume);
+
+            SFX_MeleeEnemy_AttackSlash.Post(gameObject);
         }
 
         protected override void CancelAttack()

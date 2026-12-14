@@ -56,7 +56,7 @@ MonoBehaviour:
   m_Intensity: 5.59
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 51d7fb60
+  m_ApplyToSortingLayers: 51d7fb60i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -71,6 +71,9 @@ MonoBehaviour:
   m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
   m_LocalBounds:
     m_Center: {x: 0, y: -0.00000011920929, z: 0}
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
@@ -366,6 +369,7 @@ MonoBehaviour:
     regenDelay: 0
   onEliminated: 2
   delay: 0
+  controlDelayAfterRespawn: 0
   isMovementEnabled: 1
   isTargetingEnabled: 1
   isAttackEnabled: 1
@@ -374,6 +378,8 @@ MonoBehaviour:
   maxFallSpeed: 53
   groundSlopeLimit: 45
   wallSlopeLimit: 45
+  canBeStoodOn: 0
+  pushOffSpeed: 9
   targetingMode: 1
   targetTag: Player
   targetRadius: 9
@@ -602,12 +608,36 @@ MonoBehaviour:
   shockwaveHitVfxPrefab: {fileID: 8375595911751821545, guid: 03fda2a232aca43e79e86d63832f9856, type: 3}
   audioSource: {fileID: 8747675991440856475}
   strikeClip: {fileID: 8300000, guid: 5c55d341e1c5a47bd9d847aeaab8f5d3, type: 3}
+  SFX_Boss_AttackSlash:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 24d2bd966158f43c2928beed45aaa893, type: 2}
+  SFX_Boss_AttackSlash_Stop:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 86e12114a2fea42518907002de3811ce, type: 2}
   strikeVolume: 1
   chargedStrikeClip: {fileID: 8300000, guid: 879a31b2c713544fa9d555715289ac7a, type: 3}
+  SFX_Boss_ChargedAttack:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 7d451968f8cfe434ebd9e6791d412135, type: 2}
   chargedStrikeVolume: 1.5
   shockwaveClip: {fileID: 8300000, guid: 185c3c96954f245aba5f816bbefc7aa5, type: 3}
+  SFX_Boss_Shockwave:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f0480bfecffc54556b395817976f26d9, type: 2}
   shockwaveVolume: 1
   chargeLoopClip: {fileID: 8300000, guid: ff443b40e3dfd4e06b2579bc06603e5f, type: 3}
+  SFX_Boss_ChargeLoop_Start:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 6f95fe072a708411680d7ce1079d40b9, type: 2}
+  SFX_Boss_ChargeLoop_Stop:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: a62c5abd280994e5f9a1ceab8b75a213, type: 2}
   chargeLoop:
     volume: 1
     volumeAtStart: 1
@@ -658,6 +688,22 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 2c74e03f9565d4604976ea0272c8b58f, type: 3}
   eliminationVolume: 1
   pitchVariation: 0.08
+  SFX_MeleeEnemy_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+  SFX_Boss_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9fce6eb0522204981af3dcea52df3b9b, type: 2}
+  SFX_Boss_AttackSlash_Stop:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 86e12114a2fea42518907002de3811ce, type: 2}
+  SFX_GrenadeEnemy_HitReact:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
 --- !u!1001 &3712033178411725016
 PrefabInstance:
   m_ObjectHideFlags: 0

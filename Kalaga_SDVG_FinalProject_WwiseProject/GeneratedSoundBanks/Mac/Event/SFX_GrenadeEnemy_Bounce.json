@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "4243544578",
+    "Type": "Event",
+    "GUID": "{314420D9-3A4F-48F2-ACF5-1866EA58779F}",
+    "Language": "SFX",
+    "Hash": "{F6EAE781-1987-AB99-4DD5-6ADFDA9939B4}",
+    "ObjectPath": "SFX_GrenadeEnemy_Bounce",
+    "ShortName": "SFX_GrenadeEnemy_Bounce",
+    "Path": "Event/SFX_GrenadeEnemy_Bounce.bnk",
+    "Media": [
+     {
+      "Id": "780941809",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_Bounce.wav",
+      "Path": "Media/780941809.wem",
+      "CachePath": "11/{1171AFDD-53EC-8528-CA53-D654464056C0}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "4243544578",
+      "Name": "SFX_GrenadeEnemy_Bounce",
+      "ObjectPath": "\\Events\\Default Work Unit\\Grenade Enemy\\SFX_GrenadeEnemy_Bounce",
+      "GUID": "{314420D9-3A4F-48F2-ACF5-1866EA58779F}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.48827082",
+      "DurationMax": "0.48827082",
+      "MediaRefs": [
+       {
+        "Id": "780941809"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{D545D1D3-BE6D-FF63-ED9F-0F656A8645F5}"
+ }
+}

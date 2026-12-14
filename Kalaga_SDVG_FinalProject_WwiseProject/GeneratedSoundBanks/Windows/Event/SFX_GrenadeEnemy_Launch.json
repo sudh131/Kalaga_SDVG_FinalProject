@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3352327499",
+    "Type": "Event",
+    "GUID": "{002727A2-2E0A-4EC8-A6AA-5A0ECD268362}",
+    "Language": "SFX",
+    "Hash": "{0AE7C25B-A5F2-A903-6337-BDA386B10503}",
+    "ObjectPath": "SFX_GrenadeEnemy_Launch",
+    "ShortName": "SFX_GrenadeEnemy_Launch",
+    "Path": "Event/SFX_GrenadeEnemy_Launch.bnk",
+    "Media": [
+     {
+      "Id": "679167968",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_Launch.wav",
+      "Path": "Media/679167968.wem",
+      "CachePath": "22/{224D17CF-2A1C-F8C5-EE67-E64D44222008}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3352327499",
+      "Name": "SFX_GrenadeEnemy_Launch",
+      "ObjectPath": "\\Events\\Default Work Unit\\Grenade Enemy\\SFX_GrenadeEnemy_Launch",
+      "GUID": "{002727A2-2E0A-4EC8-A6AA-5A0ECD268362}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.859375",
+      "DurationMax": "0.859375",
+      "MediaRefs": [
+       {
+        "Id": "679167968"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FD4588F8-6B93-24C8-FC2B-128CC193DA63}"
+ }
+}

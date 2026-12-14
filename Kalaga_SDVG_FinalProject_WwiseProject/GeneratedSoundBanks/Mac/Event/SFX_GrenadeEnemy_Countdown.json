@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1744240807",
+    "Type": "Event",
+    "GUID": "{63316D07-4863-4E95-9D6C-417A06026974}",
+    "Language": "SFX",
+    "Hash": "{D24C6A03-9AA9-69DE-19AA-BFD79E1F066E}",
+    "ObjectPath": "SFX_GrenadeEnemy_Countdown",
+    "ShortName": "SFX_GrenadeEnemy_Countdown",
+    "Path": "Event/SFX_GrenadeEnemy_Countdown.bnk",
+    "Media": [
+     {
+      "Id": "196899864",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_Countdown.wav",
+      "Path": "Media/196899864.wem",
+      "CachePath": "BD/{BDBFB8C2-D70A-0F65-628B-82C54F212133}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1744240807",
+      "Name": "SFX_GrenadeEnemy_Countdown",
+      "ObjectPath": "\\Events\\Default Work Unit\\Grenade Enemy\\SFX_GrenadeEnemy_Countdown",
+      "GUID": "{63316D07-4863-4E95-9D6C-417A06026974}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "2.375",
+      "DurationMax": "2.375",
+      "MediaRefs": [
+       {
+        "Id": "196899864"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{3D023F90-396B-C12B-FD9B-81176484F3A5}"
+ }
+}

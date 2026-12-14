@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "425468558",
+    "Type": "Event",
+    "GUID": "{EC81F258-FC2C-4B93-8B4A-1FB79694CD4B}",
+    "Language": "SFX",
+    "Hash": "{1650F5FF-27A6-0137-4ED3-EB3867815FF4}",
+    "ObjectPath": "SFX_GrenadeEnemy_HitReact",
+    "ShortName": "SFX_GrenadeEnemy_HitReact",
+    "Path": "Event/SFX_GrenadeEnemy_HitReact.bnk",
+    "Media": [
+     {
+      "Id": "40630911",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_HitReacts\\SFX_GrenadeEnemy_HitReact_2.wav",
+      "Path": "Media/40630911.wem",
+      "CachePath": "F3/{F3A99C7B-E9B2-7BFF-CF21-829EBD401AD5}.wem"
+     },
+     {
+      "Id": "121494544",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_HitReacts\\SFX_GrenadeEnemy_HitReact_3.wav",
+      "Path": "Media/121494544.wem",
+      "CachePath": "16/{16001F66-46E6-0C1E-02F7-C55ACA19112C}.wem"
+     },
+     {
+      "Id": "337671024",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_HitReacts\\SFX_GrenadeEnemy_HitReact_1.wav",
+      "Path": "Media/337671024.wem",
+      "CachePath": "E7/{E7B7B398-DC84-7185-FF57-1A8A15373200}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "425468558",
+      "Name": "SFX_GrenadeEnemy_HitReact",
+      "ObjectPath": "\\Events\\Default Work Unit\\Grenade Enemy\\SFX_GrenadeEnemy_HitReact",
+      "GUID": "{EC81F258-FC2C-4B93-8B4A-1FB79694CD4B}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "40630911"
+       },
+       {
+        "Id": "121494544"
+       },
+       {
+        "Id": "337671024"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{D13C1ACA-78DB-46E2-F25C-9415ED2732F2}"
+ }
+}

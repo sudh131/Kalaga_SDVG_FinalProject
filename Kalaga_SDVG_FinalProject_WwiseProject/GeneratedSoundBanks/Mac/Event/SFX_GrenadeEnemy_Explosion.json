@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1159275155",
+    "Type": "Event",
+    "GUID": "{7BD1814B-7591-4742-8A55-93D7E52B878E}",
+    "Language": "SFX",
+    "Hash": "{1A3DA605-7822-172E-367F-2EC8F188872B}",
+    "ObjectPath": "SFX_GrenadeEnemy_Explosion",
+    "ShortName": "SFX_GrenadeEnemy_Explosion",
+    "Path": "Event/SFX_GrenadeEnemy_Explosion.bnk",
+    "Media": [
+     {
+      "Id": "562014397",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GrenadeEnemy\\SFX_GrenadeEnemy_Explosion.wav",
+      "Path": "Media/562014397.wem",
+      "CachePath": "8E/{8E119463-DBB7-18A7-79A1-8DFDC8D309BF}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1159275155",
+      "Name": "SFX_GrenadeEnemy_Explosion",
+      "ObjectPath": "\\Events\\Default Work Unit\\Grenade Enemy\\SFX_GrenadeEnemy_Explosion",
+      "GUID": "{7BD1814B-7591-4742-8A55-93D7E52B878E}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "3.7949166",
+      "DurationMax": "3.7949166",
+      "MediaRefs": [
+       {
+        "Id": "562014397"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{DFF75E05-5A18-C3B5-D2B4-7B5CD52896BA}"
+ }
+}

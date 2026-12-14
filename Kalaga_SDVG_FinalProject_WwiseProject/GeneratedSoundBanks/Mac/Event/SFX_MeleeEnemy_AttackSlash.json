@@ -1,0 +1,61 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3460603703",
+    "Type": "Event",
+    "GUID": "{6CC2C9A3-1D93-490B-9E65-2B527F502799}",
+    "Language": "SFX",
+    "Hash": "{A1D49108-28EC-4D87-93E4-95E3D0CE4B84}",
+    "ObjectPath": "SFX_MeleeEnemy_AttackSlash",
+    "ShortName": "SFX_MeleeEnemy_AttackSlash",
+    "Path": "Event/SFX_MeleeEnemy_AttackSlash.bnk",
+    "Media": [
+     {
+      "Id": "794707953",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_AttackSlash\\SFX_MeleeEnemy_AttackSlash_1.wav",
+      "Path": "Media/794707953.wem",
+      "CachePath": "C6/{C6227B6D-3A59-498B-5071-EBBE81E9C56E}.wem"
+     },
+     {
+      "Id": "828048748",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_AttackSlash\\SFX_MeleeEnemy_AttackSlash_2.wav",
+      "Path": "Media/828048748.wem",
+      "CachePath": "93/{93C8DC1D-EAA1-5B88-A688-194948F0C6E9}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3460603703",
+      "Name": "SFX_MeleeEnemy_AttackSlash",
+      "ObjectPath": "\\Events\\Default Work Unit\\Melee Enemy\\SFX_MeleeEnemy_AttackSlash",
+      "GUID": "{6CC2C9A3-1D93-490B-9E65-2B527F502799}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "794707953"
+       },
+       {
+        "Id": "828048748"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{8B29155B-D5C8-2B9E-9BCF-4588871C38B8}"
+ }
+}

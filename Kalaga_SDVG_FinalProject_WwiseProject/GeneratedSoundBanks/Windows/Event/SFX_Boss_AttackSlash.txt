@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3580581660	SFX_Boss_AttackSlash			\Default Work Unit\Boss\SFX_Boss_AttackSlash	
+

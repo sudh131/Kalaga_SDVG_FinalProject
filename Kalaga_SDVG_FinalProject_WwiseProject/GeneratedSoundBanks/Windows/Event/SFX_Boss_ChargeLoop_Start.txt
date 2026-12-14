@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	976172078	SFX_Boss_ChargeLoop_Start			\Default Work Unit\Boss\SFX_Boss_ChargeLoop_Start	
+

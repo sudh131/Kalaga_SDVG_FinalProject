@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1773615527",
+    "Type": "Event",
+    "GUID": "{171F3A9D-49AC-4B74-8925-641B943FA67B}",
+    "Language": "SFX",
+    "Hash": "{D745F1B0-06CC-AAE9-3D8A-83ECE28A40CE}",
+    "ObjectPath": "SFX_MeleeEnemy_Growl",
+    "ShortName": "SFX_MeleeEnemy_Growl",
+    "Path": "Event/SFX_MeleeEnemy_Growl.bnk",
+    "Media": [
+     {
+      "Id": "122215529",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_Growl\\SFX_MeleeEnemy_Growl_1.wav",
+      "Path": "Media/122215529.wem",
+      "CachePath": "0F/{0FC24936-5AEC-65D7-B022-8B35CC55E099}.wem"
+     },
+     {
+      "Id": "256052539",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_Growl\\SFX_MeleeEnemy_Growl_2.wav",
+      "Path": "Media/256052539.wem",
+      "CachePath": "6E/{6E011149-6AAC-968D-970A-5E7A84093B06}.wem"
+     },
+     {
+      "Id": "481073895",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_Growl\\SFX_MeleeEnemy_Growl_3.wav",
+      "Path": "Media/481073895.wem",
+      "CachePath": "70/{70DD65F2-A6F3-056D-2F17-BEE4D5AE1628}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1773615527",
+      "Name": "SFX_MeleeEnemy_Growl",
+      "ObjectPath": "\\Events\\Default Work Unit\\Melee Enemy\\SFX_MeleeEnemy_Growl",
+      "GUID": "{171F3A9D-49AC-4B74-8925-641B943FA67B}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "4",
+      "DurationMax": "4",
+      "MediaRefs": [
+       {
+        "Id": "122215529"
+       },
+       {
+        "Id": "256052539"
+       },
+       {
+        "Id": "481073895"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{CC07F6FB-04E7-116D-5B0A-1D99565CC41A}"
+ }
+}

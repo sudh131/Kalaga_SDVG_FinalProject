@@ -26,6 +26,15 @@ namespace Blocks.GameFeel
         [Tooltip("Each sound is pitched up or down by up to this much, so repeats don't sound identical. 0 = no variation.")]
         [SerializeField][Range(0f, 0.5f)] float pitchVariation = 0.08f;
 
+        //------------------------Hit react SFX--------------------------------------------
+
+        public AK.Wwise.Event SFX_MeleeEnemy_HitReact;
+
+        public AK.Wwise.Event SFX_Boss_HitReact;
+        public AK.Wwise.Event SFX_Boss_AttackSlash_Stop;
+
+        public AK.Wwise.Event SFX_GrenadeEnemy_HitReact;
+
         BuildingBlocksCharacter m_Character;
         AudioHelper m_Audio;
 
@@ -68,11 +77,27 @@ namespace Blocks.GameFeel
         void HandleDamaged(DamageInfo _)
         {
             PlayRandom(hitClips, hitVolume);
+
+            SFX_MeleeEnemy_HitReact.Post(gameObject);
+
+            SFX_Boss_HitReact.Post(gameObject);
+            SFX_Boss_AttackSlash_Stop.Post(gameObject);
+
+            SFX_GrenadeEnemy_HitReact.Post(gameObject);
+
         }
 
         void HandleEliminated()
         {
             PlayRandom(eliminationClips, eliminationVolume);
+
+            SFX_MeleeEnemy_HitReact.Post(gameObject);
+
+            SFX_Boss_HitReact.Post(gameObject);
+            SFX_Boss_AttackSlash_Stop.Post(gameObject);
+
+            SFX_GrenadeEnemy_HitReact.Post(gameObject);
+            
         }
 
         void PlayRandom(AudioClip[] clips, float volume)

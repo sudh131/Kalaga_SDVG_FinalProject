@@ -94,20 +94,42 @@ namespace Blocks.Attack
         [SerializeField] AudioSource audioSource;
         [Tooltip("Played as the axe starts swinging — the moment the attack animation begins, not when the hit " +
                  "lands. Used by both attacks unless Charged Strike Clip is set.")]
+
+        //----------------------------------------------Attack Slash SFX---------------------------------------------
         [SerializeField] AudioClip strikeClip;
         [Tooltip("1 is the clip's own level; above that boosts it. Effect recordings are usually mastered far " +
                  "quieter than music, so they need the boost to be heard at all.")]
+
+        public AK.Wwise.Event SFX_Boss_AttackSlash;
+        public AK.Wwise.Event SFX_Boss_AttackSlash_Stop;
+
         [SerializeField][Range(0f, 5f)] float strikeVolume = 2.5f;
         [Tooltip("Played instead of Strike Clip when the charged strike releases. Leave empty to reuse Strike Clip.")]
+
+        //----------------------------------------------Charged Attack SFX---------------------------------------
         [SerializeField] AudioClip chargedStrikeClip;
         [Tooltip("Volume for the charged release — raise it above Strike Volume so the big swing hits harder.")]
+
+        public AK.Wwise.Event SFX_Boss_ChargedAttack;
+
         [SerializeField][Range(0f, 5f)] float chargedStrikeVolume = 3f;
         [Tooltip("Played when the shockwave launches, alongside the Shockwave Vfx.")]
+
+        //------------------------------------------Shockwave SFX--------------------------------------------------
         [SerializeField] AudioClip shockwaveClip;
+
+        public AK.Wwise.Event SFX_Boss_Shockwave;
+
         [SerializeField][Range(0f, 5f)] float shockwaveVolume = 2.5f;
         [Tooltip("Looping sound held while the boss telegraphs its charged strike. It fades in, so it can be " +
                  "matched to the start of the charge animation.")]
+
+        //---------------------------------------------Charge Loop SFX----------------------------------------------
         [SerializeField] AudioClip chargeLoopClip;
+
+        public AK.Wwise.Event SFX_Boss_ChargeLoop_Start;
+        public AK.Wwise.Event SFX_Boss_ChargeLoop_Stop;
+
         [SerializeField] ChargeLoopSettings chargeLoop = ChargeLoopSettings.Default;
         [Tooltip("Each one-shot is pitched up or down by up to this much, so repeats don't sound identical. 0 = no variation.")]
         [SerializeField][Range(0f, 0.5f)] float pitchVariation = 0.08f;
@@ -218,6 +240,8 @@ namespace Blocks.Attack
             // on a source CancelAttack can take back.
             PlaySwing(strikeClip, strikeVolume);
 
+            SFX_Boss_AttackSlash.Post(gameObject);
+
             // A zero windup strikes on the same frame the swing starts.
             if (!BeginWindup(windupTime)) LandHit();
         }
@@ -232,6 +256,8 @@ namespace Blocks.Attack
             Character.SetAttackMovementLock(true);
             Character.NotifyAttackCharging(true);
             m_Audio.StartLoop(chargeLoopClip, in chargeLoop);
+
+            SFX_Boss_ChargeLoop_Start.Post(gameObject);
 
             m_Phase = Phase.Charging;
             m_ChargeElapsed = 0f;
@@ -249,6 +275,10 @@ namespace Blocks.Attack
 
             m_Audio.StopLoop(immediate: false);
             PlaySwing(chargedStrikeClip != null ? chargedStrikeClip : strikeClip, chargedStrikeVolume);
+
+            SFX_Boss_ChargedAttack.Post(gameObject);
+
+            SFX_Boss_ChargeLoop_Stop.Post(gameObject);
 
             // The charge phase is over either way, and a zero windup lands the release immediately.
             m_Phase = Phase.Ready;
@@ -344,6 +374,8 @@ namespace Blocks.Attack
             SpawnVfx(shockwaveVfxPrefab, m_WaveStart);
             m_Audio.Play(shockwaveClip, shockwaveVolume);
 
+            SFX_Boss_Shockwave.Post(gameObject);
+
             // The boss is free to act again once the wave is on its way; the wave keeps its own course.
             ReleaseMovementHold();
         }
@@ -394,6 +426,8 @@ namespace Blocks.Attack
 
                 // Cut dead, not faded: nothing would tick the fade down once the stun freezes attack ticks.
                 m_Audio.StopLoop(immediate: true);
+               SFX_Boss_ChargeLoop_Stop.Post(gameObject);
+               SFX_Boss_AttackSlash_Stop.Post(gameObject);
             }
 
             // The swing sound leads the impact frame by the whole windup, so an interrupt always catches
@@ -423,6 +457,9 @@ namespace Blocks.Attack
             // for the fade. Back to full here in case the last swing was cut short.
             m_SwingSource.volume = 1f;
             m_Audio.PlayOn(m_SwingSource, clip, volume);
+
+            //SFX_Boss_AttackSlash.Post(gameObject);
+            //SFX_Boss_ChargedAttack.Post(gameObject);
         }
 
         void StopSwing(bool immediate)
@@ -437,10 +474,12 @@ namespace Blocks.Attack
             if (immediate || !isActiveAndEnabled)
             {
                 m_SwingSource.Stop();
+                SFX_Boss_AttackSlash_Stop.Post(gameObject);
                 return;
             }
 
             m_SwingFadeRoutine = StartCoroutine(FadeOutSwing());
+
         }
 
         void StopSwingFade()

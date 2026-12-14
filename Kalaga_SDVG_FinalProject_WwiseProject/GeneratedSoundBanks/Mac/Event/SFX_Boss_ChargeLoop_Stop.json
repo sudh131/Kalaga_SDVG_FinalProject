@@ -1,0 +1,34 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1398055694",
+    "Type": "Event",
+    "GUID": "{8BA9A332-CC4C-4A32-A04C-51702A2A34D9}",
+    "Language": "SFX",
+    "Hash": "{F8D2947A-A8D1-297A-F25C-684E1AEF7E52}",
+    "ObjectPath": "SFX_Boss_ChargeLoop_Stop",
+    "ShortName": "SFX_Boss_ChargeLoop_Stop",
+    "Path": "Event/SFX_Boss_ChargeLoop_Stop.bnk",
+    "Events": [
+     {
+      "Id": "1398055694",
+      "Name": "SFX_Boss_ChargeLoop_Stop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Boss\\SFX_Boss_ChargeLoop_Stop",
+      "GUID": "{8BA9A332-CC4C-4A32-A04C-51702A2A34D9}",
+      "MaxAttenuation": "0",
+      "MaxAttenuationType": "Finite",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{50126E7B-D56E-9033-55BC-C00663B1A226}"
+ }
+}

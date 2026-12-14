@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "4195469684",
+    "Type": "Event",
+    "GUID": "{28568F9A-F7FE-4313-832B-34B3BB60F7A9}",
+    "Language": "SFX",
+    "Hash": "{25977785-00CB-8A8B-160D-2285E0520BDB}",
+    "ObjectPath": "SFX_MeleeEnemy_HitReact",
+    "ShortName": "SFX_MeleeEnemy_HitReact",
+    "Path": "Event/SFX_MeleeEnemy_HitReact.bnk",
+    "Media": [
+     {
+      "Id": "210189482",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_HitReacts\\SFX_MeleeEnemy_HitReact_1.wav",
+      "Path": "Media/210189482.wem",
+      "CachePath": "0F/{0F3887F9-48EF-6AA4-E961-332958E4A230}.wem"
+     },
+     {
+      "Id": "472081429",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_HitReacts\\SFX_MeleeEnemy_HitReact_3.wav",
+      "Path": "Media/472081429.wem",
+      "CachePath": "51/{5100AD1F-CD3E-0883-B933-99FC0284B578}.wem"
+     },
+     {
+      "Id": "919200156",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_MeleeEnemy\\SFX_MeleeEnemy_HitReacts\\SFX_MeleeEnemy_HitReact_2.wav",
+      "Path": "Media/919200156.wem",
+      "CachePath": "8A/{8AE54CED-D80F-885B-7132-E5B9A2A7D3BB}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "4195469684",
+      "Name": "SFX_MeleeEnemy_HitReact",
+      "ObjectPath": "\\Events\\Default Work Unit\\Melee Enemy\\SFX_MeleeEnemy_HitReact",
+      "GUID": "{28568F9A-F7FE-4313-832B-34B3BB60F7A9}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "210189482"
+       },
+       {
+        "Id": "472081429"
+       },
+       {
+        "Id": "919200156"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{31F71E13-CB51-14A1-BA67-882AF66A1358}"
+ }
+}

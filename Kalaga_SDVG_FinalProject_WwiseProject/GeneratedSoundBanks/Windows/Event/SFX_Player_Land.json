@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{31B0C23C-59E7-4425-AF45-2D74BD9E1C70}",
     "Language": "SFX",
-    "Hash": "{F4B41E11-06E5-49C1-3864-AF0F1462EEF8}",
+    "Hash": "{AACF86FB-AD0F-FC80-BC47-748E114719B4}",
     "ObjectPath": "SFX_Player_Land",
     "ShortName": "SFX_Player_Land",
     "Path": "Event/SFX_Player_Land.bnk",
@@ -44,6 +44,6 @@
     ]
    }
   ],
-  "FileHash": "{D049EEAA-11C4-635D-042C-5C45845DD1B9}"
+  "FileHash": "{D90C8143-FA76-EDC7-0D7B-1688209E5091}"
  }
 }
