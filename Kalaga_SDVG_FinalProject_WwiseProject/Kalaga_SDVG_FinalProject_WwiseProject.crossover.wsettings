@@ -3,7 +3,17 @@
 	<UserProjectSettingsInfo>
 		<UserProjectSettings Name="" ID="{2220F4EF-737B-443C-953A-CABF0E61DFA1}">
 			<PropertyList>
+				<Property Name="AudioFileImporter\x64_FilesToImport" Type="string" Value="AAAAAAAAAAA="/>
+				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="Y:\SDVG\Kalaga_SDVG_FinalProject\Kalaga_SDVG_FinalProject_WwiseProject\Originals\SFX\"/>
+				<Property Name="AudioFilesImporter\Path" Type="string" Value="Y:\SDVG\Kalaga_SDVG_FinalProject\Kalaga_SDVG_FinalProject_WwiseProject\Originals\SFX\SFX_Player\SFX_Player_AttackSlash\"/>
+				<Property Name="Event Action List\{31B0C23C-59E7-4425-AF45-2D74BD9E1C70}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{8ABE46DF-5ACF-41C2-A14B-7AF205269EA7}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{8B90436E-55BD-426D-A982-12F0BB25E752}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{8C2941CD-3CB8-49B4-87DD-AB3D3108D8A5}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{9A74145C-17CE-4F82-B805-D4CF061F8547}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{C64F1726-FD82-4D0F-8563-C09C4119DC07}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{E8C36135-A4E6-450A-9F72-99610F7E5D1E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{F1654952-4EDC-4A74-8B5F-4F570A225030}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="EventView\FilterMode1" Type="int32" Value="2"/>
 				<Property Name="EventView\FilterMode2" Type="int32" Value="2"/>
 				<Property Name="ExternalSourcesInputPath" Type="string">

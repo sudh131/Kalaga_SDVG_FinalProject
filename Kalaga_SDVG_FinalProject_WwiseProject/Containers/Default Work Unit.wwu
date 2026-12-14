@@ -1,6 +1,342 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Default Work Unit" ID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="SFX_Player" ID="{4AACD315-D698-41B5-9C66-60B73823F309}" ShortID="203531985">
+					<ChildrenList>
+						<Folder Name="Movement" ID="{E23E6699-C06C-436C-A1F9-1617774361A9}" ShortID="156604583">
+							<ChildrenList>
+								<RandomSequenceContainer Name="SFX_Footsteps" ID="{096C605A-C6EA-4F90-B1C8-9C0F70F04D85}" ShortID="629567412">
+									<PropertyList>
+										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="SFX_Player_Footstep_4" ID="{1F879897-E3E1-43D7-B15D-3CEFF415E170}" ShortID="374606585">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_Footstep_4" ID="{583B1196-97BE-4E96-BECA-4385D15301C8}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_Movement\SFX_Player_Footsteps\SFX_Player_Footstep_4.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="173866987"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_Footstep_4" ID="{583B1196-97BE-4E96-BECA-4385D15301C8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SFX_Player_Footstep_3" ID="{34A954F4-E24F-4F34-8943-ABB2050C7EE4}" ShortID="519153397">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_Footstep_3" ID="{2B691B16-85CB-46E7-B47A-5942235DB1E8}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_Movement\SFX_Player_Footsteps\SFX_Player_Footstep_3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="107526968"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_Footstep_3" ID="{2B691B16-85CB-46E7-B47A-5942235DB1E8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SFX_Player_Footstep_2" ID="{EEEA505A-6F07-4797-9446-931E256ED63C}" ShortID="784501452">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_Footstep_2" ID="{8F33E2DE-C510-4C0E-AFBB-0F7D364A9DF8}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_Movement\SFX_Player_Footsteps\SFX_Player_Footstep_2.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="573800965"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_Footstep_2" ID="{8F33E2DE-C510-4C0E-AFBB-0F7D364A9DF8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SFX_Player_Footstep_1" ID="{EA808C2A-F0C5-4084-96B8-629722381D45}" ShortID="789436126">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_Footstep_1" ID="{1FABDF2D-025A-46B2-9698-55566C2DB063}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_Movement\SFX_Player_Footsteps\SFX_Player_Footstep_1.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1043532746"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_Footstep_1" ID="{1FABDF2D-025A-46B2-9698-55566C2DB063}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<Sound Name="SFX_Jump" ID="{7D90ED42-7411-4B28-B03E-8AD3EDA35BE3}" ShortID="603761568">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Player_Jump" ID="{A30C07CF-B539-458D-ACA9-D710D0D3F2B7}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Player\SFX_Player_Movement\SFX_Player_Jump.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="449814894"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Player_Jump" ID="{A30C07CF-B539-458D-ACA9-D710D0D3F2B7}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Land" ID="{4F0DEB8D-D3C6-40DF-A783-40D14A2217C4}" ShortID="214525806">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Player_Land" ID="{503913FE-44C3-4B11-B683-25AB405A7954}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Player\SFX_Player_Movement\SFX_Player_Land.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="479755811"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Player_Land" ID="{503913FE-44C3-4B11-B683-25AB405A7954}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Combat" ID="{C92D690C-2ECE-42C6-85D3-EC86018939ED}" ShortID="645800282">
+							<ChildrenList>
+								<Sound Name="SFX_Player_ChargeLoop" ID="{54A246F0-655F-4258-BF58-52C42B7C6720}" ShortID="696818606">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Player_ChargeLoop" ID="{3CF00B1F-3258-459F-9842-80B29BDB07FD}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.64583"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.40495"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.11836"/>
+												<Property Name="LoopEnd" Type="Real64" Value="3.09406"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX_Player\SFX_Player_Projectile\SFX_Player_ChargeLoop.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="407918681"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Player_ChargeLoop" ID="{3CF00B1F-3258-459F-9842-80B29BDB07FD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Player_ProjectileAttack" ID="{1F552E19-D0D1-4E45-981F-A817A695889E}" ShortID="1014004582">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX _Player_ProjectileAttack" ID="{5C35933F-064A-4CC4-908A-5E7EE6AE5F86}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Player\SFX_Player_Projectile\SFX _Player_ProjectileAttack.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="465161348"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX _Player_ProjectileAttack" ID="{5C35933F-064A-4CC4-908A-5E7EE6AE5F86}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Player_ProjectileHit" ID="{371F1AF4-844C-4F85-9D83-2F71CFBA672B}" ShortID="93369611">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFX_Player_ProjectileHit" ID="{3CF1BADC-3F6F-42F6-870A-133DF00BADC9}">
+											<Language>SFX</Language>
+											<AudioFile>SFX_Player\SFX_Player_Projectile\SFX_Player_ProjectileHit.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="20057195"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFX_Player_ProjectileHit" ID="{3CF1BADC-3F6F-42F6-870A-133DF00BADC9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<RandomSequenceContainer Name="SFX_Player_AttackSlash" ID="{CF49F2C4-6449-4C89-9BC8-360B8DF29B16}" ShortID="812511237">
+									<PropertyList>
+										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="SFX_Player_AttackSlash_3" ID="{5360DEBC-73EF-4E82-9816-8EE290522A45}" ShortID="962565044">
+											<PropertyList>
+												<Property Name="Weight" Type="Real64">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_AttackSlash_3" ID="{69F49678-30B6-4C75-BEA7-70FF3475C85E}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_AttackSlash\SFX_Player_AttackSlash_3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="228905598"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_AttackSlash_3" ID="{69F49678-30B6-4C75-BEA7-70FF3475C85E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SFX_Player_AttackSlash_2" ID="{8F4E726D-F127-473B-95C4-478F38DAFE57}" ShortID="274143038">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_AttackSlash_2" ID="{03DD931F-BD7A-4807-A888-BEB32E1305F9}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_AttackSlash\SFX_Player_AttackSlash_2.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="916728459"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_AttackSlash_2" ID="{03DD931F-BD7A-4807-A888-BEB32E1305F9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SFX_Player_AttackSlash_1" ID="{42FECC5A-9B5D-4ACD-A987-FC7DDE32E5EE}" ShortID="1046784296">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFX_Player_AttackSlash_1" ID="{F74206E6-D5A4-4EC7-8BD5-13E9721B3B96}">
+													<Language>SFX</Language>
+													<AudioFile>SFX_Player\SFX_Player_AttackSlash\SFX_Player_AttackSlash_1.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1045616329"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SFX_Player_AttackSlash_1" ID="{F74206E6-D5A4-4EC7-8BD5-13E9721B3B96}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>

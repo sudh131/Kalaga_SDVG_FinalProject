@@ -5,7 +5,105 @@
 			<ChildrenList>
 				<Folder Name="Player" ID="{BFFE6098-8A46-4E32-BDB9-033835805BA4}" ShortID="962826679">
 					<ChildrenList>
-						<Event Name="PlayerChargeLoop_Start" ID="{8ABE46DF-5ACF-41C2-A14B-7AF205269EA7}"/>
+						<Folder Name="Combat" ID="{618BFE6E-231F-4F9A-A685-AACB2134C819}" ShortID="735649446">
+							<ChildrenList>
+								<Event Name="SFX_Player_ChargeLoop_Start" ID="{8ABE46DF-5ACF-41C2-A14B-7AF205269EA7}">
+									<ChildrenList>
+										<Action Name="" ID="{1623FC7C-796F-4701-A00C-7217E4AE99EA}" ShortID="591549689">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Player_ChargeLoop" ID="{54A246F0-655F-4258-BF58-52C42B7C6720}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Player_ChargeLoop_Stop" ID="{C64F1726-FD82-4D0F-8563-C09C4119DC07}">
+									<ChildrenList>
+										<Action Name="" ID="{E9968B52-78DF-449E-8752-F1E84BED9D36}" ShortID="851742963">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Player_ChargeLoop" ID="{54A246F0-655F-4258-BF58-52C42B7C6720}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Player_AttackSlash" ID="{E8C36135-A4E6-450A-9F72-99610F7E5D1E}">
+									<ChildrenList>
+										<Action Name="" ID="{F33EF551-8721-4ECE-9B75-4AC906DB7CF9}" ShortID="177695945">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Player_AttackSlash" ID="{CF49F2C4-6449-4C89-9BC8-360B8DF29B16}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Player_ProjectileAttack" ID="{F1654952-4EDC-4A74-8B5F-4F570A225030}">
+									<ChildrenList>
+										<Action Name="" ID="{0BDA9B4D-E77F-42EA-BAC7-CEF7A9977244}" ShortID="1022315354">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Player_ProjectileAttack" ID="{1F552E19-D0D1-4E45-981F-A817A695889E}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Player_ProjectileHit" ID="{8B90436E-55BD-426D-A982-12F0BB25E752}">
+									<ChildrenList>
+										<Action Name="" ID="{51C04388-DB48-4B81-9755-953896037AB1}" ShortID="492121730">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Player_ProjectileHit" ID="{371F1AF4-844C-4F85-9D83-2F71CFBA672B}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Movement" ID="{B616CEED-9DD2-49E5-B3B4-E863931D7C33}" ShortID="295529210">
+							<ChildrenList>
+								<Event Name="SFX_Player_Footstep" ID="{9A74145C-17CE-4F82-B805-D4CF061F8547}">
+									<ChildrenList>
+										<Action Name="" ID="{FDA7203B-C842-4019-989A-FC0152FF4FAF}" ShortID="424625204">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Footsteps" ID="{096C605A-C6EA-4F90-B1C8-9C0F70F04D85}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Player_Jump" ID="{8C2941CD-3CB8-49B4-87DD-AB3D3108D8A5}">
+									<ChildrenList>
+										<Action Name="" ID="{101CDFB2-9F79-4BCE-B61C-9248A8EBE0F0}" ShortID="572761321">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Jump" ID="{7D90ED42-7411-4B28-B03E-8AD3EDA35BE3}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Player_Land" ID="{31B0C23C-59E7-4425-AF45-2D74BD9E1C70}">
+									<ChildrenList>
+										<Action Name="" ID="{CBF13AA4-65BB-44C8-A426-EFE2E520D738}" ShortID="119057015">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Land" ID="{4F0DEB8D-D3C6-40DF-A783-40D14A2217C4}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

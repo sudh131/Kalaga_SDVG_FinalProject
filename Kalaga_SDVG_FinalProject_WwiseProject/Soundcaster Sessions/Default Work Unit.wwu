@@ -1,6 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{970B924D-0BF6-40C4-B56B-50202CDFC3B2}" SchemaVersion="133">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{970B924D-0BF6-40C4-B56B-50202CDFC3B2}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{970B924D-0BF6-40C4-B56B-50202CDFC3B2}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="Player Testing" ID="{BFDB3BFB-E3CD-4067-A7D5-F3D693429981}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="SFX_Player_Footstep" ID="{9A74145C-17CE-4F82-B805-D4CF061F8547}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_AttackSlash" ID="{E8C36135-A4E6-450A-9F72-99610F7E5D1E}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Jump" ID="{8C2941CD-3CB8-49B4-87DD-AB3D3108D8A5}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_ChargeLoop_Start" ID="{8ABE46DF-5ACF-41C2-A14B-7AF205269EA7}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Land" ID="{31B0C23C-59E7-4425-AF45-2D74BD9E1C70}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_ChargeLoop_Stop" ID="{C64F1726-FD82-4D0F-8563-C09C4119DC07}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_ProjectileAttack" ID="{F1654952-4EDC-4A74-8B5F-4F570A225030}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_ProjectileHit" ID="{8B90436E-55BD-426D-A982-12F0BB25E752}" WorkUnitID="{CBA20502-0CB3-4E6A-B728-CB4E1670CB4A}"/>
+							<Position X="4" Y="1"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>
