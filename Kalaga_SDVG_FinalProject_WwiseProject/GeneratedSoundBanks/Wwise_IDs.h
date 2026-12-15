@@ -22,6 +22,7 @@ namespace AK
         static const AkUniqueID SFX_BOSS_CHARGELOOP_STOP = 1398055694U;
         static const AkUniqueID SFX_BOSS_HITREACT = 1266027681U;
         static const AkUniqueID SFX_BOSS_SHOCKWAVE = 671260790U;
+        static const AkUniqueID SFX_GAMEEND_DEFEAT = 2935721492U;
         static const AkUniqueID SFX_GAMEEND_VICTORY = 2855960801U;
         static const AkUniqueID SFX_GRENADEENEMY_BOUNCE = 4243544578U;
         static const AkUniqueID SFX_GRENADEENEMY_COUNTDOWN = 1744240807U;

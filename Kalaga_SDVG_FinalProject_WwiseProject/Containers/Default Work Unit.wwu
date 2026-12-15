@@ -834,7 +834,7 @@
 								</Property>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-4</Value>
+										<Value>2</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -1160,6 +1160,40 @@
 							</ChildrenList>
 							<ActiveSourceList>
 								<ActiveSource Name="SFX_GameEnd_Victory" ID="{895C82D2-41CB-41EC-98FB-F1DAB5D1D447}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_GameEnd_Defeat" ID="{439FA72F-48B9-4EA4-ACED-7B750871502C}" ShortID="779835777">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{7CBCF6CB-CE14-4B05-B1F3-E88E4F0BDBD1}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B38ACB1E-DE4D-4ABF-86A5-CEAFBCFEFB4E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFX_GameEnd_Defeat" ID="{FF1F2AFD-94ED-4C54-9DF8-BBCE90673C3F}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.35796"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="3.7961"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFX_GameEnd\SFX_GameEnd_Defeat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="450261743"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFX_GameEnd_Defeat" ID="{FF1F2AFD-94ED-4C54-9DF8-BBCE90673C3F}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>

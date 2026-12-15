@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2935721492",
+    "Type": "Event",
+    "GUID": "{8CEF7BE1-764F-4A9F-96D8-0988AD562DB4}",
+    "Language": "SFX",
+    "Hash": "{565655DC-F168-C757-F5CA-D2CEE26E6BB0}",
+    "ObjectPath": "SFX_GameEnd_Defeat",
+    "ShortName": "SFX_GameEnd_Defeat",
+    "Path": "Event/SFX_GameEnd_Defeat.bnk",
+    "Media": [
+     {
+      "Id": "450261743",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SFX_GameEnd\\SFX_GameEnd_Defeat.wav",
+      "Path": "Media/450261743.wem",
+      "CachePath": "CC/{CCDE08F3-CC70-7C11-F96A-FBD3B282BE3A}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2935721492",
+      "Name": "SFX_GameEnd_Defeat",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX_GameEnd\\SFX_GameEnd_Defeat",
+      "GUID": "{8CEF7BE1-764F-4A9F-96D8-0988AD562DB4}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "3.7961",
+      "DurationMax": "3.7961",
+      "MediaRefs": [
+       {
+        "Id": "450261743"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{9036D4BD-9743-7334-6674-E1849318F03B}"
+ }
+}

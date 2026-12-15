@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{A75CE5CF-52D3-4880-8961-5E00AF6A8163}",
     "Language": "SFX",
-    "Hash": "{914F5868-2FF2-829A-373D-A30401F75DC9}",
+    "Hash": "{6C3468B0-9E2C-F423-27AD-0A9DDB9096DC}",
     "ObjectPath": "SFX_Boss_AttackSlash",
     "ShortName": "SFX_Boss_AttackSlash",
     "Path": "Event/SFX_Boss_AttackSlash.bnk",
@@ -68,6 +68,6 @@
     ]
    }
   ],
-  "FileHash": "{775C7C31-B007-0A5B-FD68-408A911AD137}"
+  "FileHash": "{A2F635E9-5352-5104-9E14-64A84F33D72A}"
  }
 }

@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2935721492	SFX_GameEnd_Defeat			\Default Work Unit\SFX_GameEnd\SFX_GameEnd_Defeat	
+

@@ -338,6 +338,17 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="SFX_GameEnd_Defeat" ID="{8CEF7BE1-764F-4A9F-96D8-0988AD562DB4}">
+							<ChildrenList>
+								<Action Name="" ID="{355BC109-C57D-4F08-B76D-36FF1C98644B}" ShortID="502386839">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFX_GameEnd_Defeat" ID="{439FA72F-48B9-4EA4-ACED-7B750871502C}" WorkUnitID="{F86E451F-ED1A-4221-A6B2-93CE7E3B966E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

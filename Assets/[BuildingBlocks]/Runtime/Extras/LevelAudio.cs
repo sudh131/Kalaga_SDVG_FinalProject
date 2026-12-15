@@ -48,6 +48,9 @@ namespace Blocks.Extras
         //------------------------------------------Death Stinger--------------------------------------------
         [SerializeField] AudioClip eliminationCue;
         [Tooltip("Trim for the elimination cue. This can only turn a clip down, never up — so use a mastered sting here. A raw effect recording peaks far below the music and will be buried even at 1.")]
+
+        public AK.Wwise.Event SFX_GameEnd_Defeat;
+
         [SerializeField, Range(0f, 1f)] float eliminationCueVolume = 0.5f;
         [Tooltip("Seconds to fade the music out once the player is eliminated. Keep it short so the cue reads over the silence.")]
         [SerializeField, Min(0f)] float eliminationFadeOut = 0.35f;
@@ -178,6 +181,8 @@ namespace Blocks.Extras
         {
             // The cue goes out first so it lands on the beat of the hit, with the music ducking under it.
             PlayCue(eliminationCue, eliminationCueVolume);
+
+            SFX_GameEnd_Defeat.Post(gameObject);
 
             // A player who never comes back never raises OnRespawned, and suspending here would leave
             // the level silent for good, so only the respawning case takes the music away.
